@@ -1,0 +1,82 @@
+{
+  "id": "15100da3002143cc802f721f34eb5f1c",
+  "module": "yolov3",
+  "title": "YOLO v3 多尺度检测",
+  "status": "completed",
+  "created": 1797995111.19764,
+  "params": {
+    "confidence": 0.25,
+    "nms": 0.45,
+    "model": "COCO 预训练"
+  },
+  "sample": {
+    "label": "课程示例 · 狗、自行车与车辆",
+    "path": "yolov3/dog-cycle-car.png"
+  },
+  "started": 1797995111.19764,
+  "elapsed": 10.163,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/15100da3002143cc802f721f34eb5f1c/00.png"
+      },
+      {
+        "title": "多尺度检测结果",
+        "url": "/outputs/15100da3002143cc802f721f34eb5f1c/01.png"
+      }
+    ],
+    "metrics": {
+      "检测目标": 3
+    },
+    "tables": [
+      {
+        "title": "本次权重",
+        "columns": [
+          "权重来源"
+        ],
+        "rows": [
+          [
+            "COCO 预训练"
+          ]
+        ]
+      },
+      {
+        "title": "目标列表",
+        "columns": [
+          "类别",
+          "分数",
+          "XYXY"
+        ],
+        "rows": [
+          [
+            1,
+            0.9896,
+            "[86.6, 104.1, 453.1, 335.6]"
+          ],
+          [
+            7,
+            0.8822,
+            "[371.9, 68.7, 542.3, 131.1]"
+          ],
+          [
+            16,
+            0.9995,
+            "[98.3, 178.4, 252.9, 419.7]"
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [
+      "尚无此模型的已完成实验报告。"
+    ],
+    "elapsed": 10.163,
+    "module": "yolov3",
+    "params": {
+      "confidence": 0.25,
+      "nms": 0.45,
+      "model": "COCO 预训练"
+    }
+  }
+}

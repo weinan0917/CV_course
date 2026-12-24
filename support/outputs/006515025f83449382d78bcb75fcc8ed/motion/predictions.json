@@ -1,0 +1,22 @@
+[
+  {
+    "label": "archery",
+    "probability": 1.0
+  },
+  {
+    "label": "throwing axe",
+    "probability": 2.2183997531750183e-13
+  },
+  {
+    "label": "yawning",
+    "probability": 4.942783822980805e-21
+  },
+  {
+    "label": "javelin throw",
+    "probability": 5.339147426571209e-22
+  },
+  {
+    "label": "golf driving",
+    "probability": 2.3838450433076247e-23
+  }
+]

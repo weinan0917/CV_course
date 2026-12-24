@@ -1,0 +1,45 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_01.png"
+    },
+    {
+      "title": "算法输出 2",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_02.png"
+    },
+    {
+      "title": "算法输出 3",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_03.png"
+    },
+    {
+      "title": "算法输出 4",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_04.png"
+    },
+    {
+      "title": "算法输出 5",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_05.png"
+    },
+    {
+      "title": "算法输出 6",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_06.png"
+    },
+    {
+      "title": "算法输出 7",
+      "url": "/outputs/6f86c2ef742943148a538ee0481086ea/motion/Kalman-Filter-CV/figure_07.png"
+    }
+  ],
+  "metrics": {
+    "图表数": 7
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "videos": [],
+  "files": [],
+  "elapsed": 4.393,
+  "module": "kalman",
+  "params": {
+    "notebook": "Kalman-Filter-CV.ipynb"
+  }
+}

@@ -1,0 +1,14 @@
+执行原作者 Notebook： Kalman-Filter-CV.ipynb
+D:\Acode\AAHomeworks\CV\visualization\support\sources\motion_labs\support\upstream\Kalman\Kalman-Filter-CV.ipynb:20: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  "cell_type": "markdown",
+D:\Acode\AAHomeworks\CV\visualization\support\sources\motion_labs\support\upstream\Kalman\Kalman-Filter-CV.ipynb:21: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  "metadata": {
+D:\Acode\AAHomeworks\CV\visualization\support\sources\motion_labs\support\upstream\Kalman\Kalman-Filter-CV.ipynb:22: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  "slideshow": {
+D:\Acode\AAHomeworks\CV\visualization\support\sources\motion_labs\support\upstream\Kalman\Kalman-Filter-CV.ipynb:23: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  "slide_type": "slide"
+D:\Acode\AAHomeworks\CV\visualization\support\sources\motion_labs\support\upstream\Kalman\Kalman-Filter-CV.ipynb:24: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  }
+D:\Acode\AAHomeworks\CV\visualization\support\sources\motion_labs\support\upstream\Kalman\Kalman-Filter-CV.ipynb:25: DeprecationWarning: Conversion of an array with ndim > 0 to a scalar is deprecated, and will error in future. Ensure you extract a single element from your array before performing this operation. (Deprecated NumPy 1.25.)
+  },
+完成，结果目录： D:\Acode\AAHomeworks\CV\visualization\support\outputs\6f86c2ef742943148a538ee0481086ea\motion

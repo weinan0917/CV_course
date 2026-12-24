@@ -1,0 +1,73 @@
+{
+  "note": "Missing paths reserve their final filenames. No dummy binary weights are created.",
+  "files": [
+    {
+      "filename": "lenet.pth",
+      "status": "present"
+    },
+    {
+      "filename": "cifar100_resnet18.pth",
+      "status": "present"
+    },
+    {
+      "filename": "fcn32.pth",
+      "status": "pending_training"
+    },
+    {
+      "filename": "fcn16.pth",
+      "status": "pending_training"
+    },
+    {
+      "filename": "fcn8.pth",
+      "status": "pending_training"
+    },
+    {
+      "filename": "yolov1_shapes.pth",
+      "status": "pending_training"
+    },
+    {
+      "filename": "yolov3_shapes.pth",
+      "status": "pending_training"
+    },
+    {
+      "filename": "vehicle_svm.joblib",
+      "status": "pending_training"
+    },
+    {
+      "filename": "bovw.joblib",
+      "status": "present"
+    },
+    {
+      "filename": "fasterrcnn_coco.pth",
+      "status": "present"
+    },
+    {
+      "filename": "maskrcnn_coco.pth",
+      "status": "present"
+    },
+    {
+      "filename": "arcface.onnx",
+      "status": "present"
+    },
+    {
+      "filename": "facenet_vggface2.pt",
+      "status": "present"
+    },
+    {
+      "filename": "yolo11/original.pt",
+      "status": "present"
+    },
+    {
+      "filename": "yolo11/improved.pt",
+      "status": "present"
+    },
+    {
+      "filename": "fall/best.pt",
+      "status": "present"
+    },
+    {
+      "filename": "fall/pose_landmarker_full.task",
+      "status": "present"
+    }
+  ]
+}

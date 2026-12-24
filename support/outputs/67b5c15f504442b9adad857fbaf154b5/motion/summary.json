@@ -1,0 +1,10 @@
+{
+  "experiment": "Optical Flow 光流",
+  "mode": "classical_algorithm",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\04-vtest.mp4",
+  "elapsed_seconds": 20.967,
+  "input_frames": 150,
+  "output_frames": 149,
+  "algorithm": "Farneback; parameters from supplied opticalflow.ipynb",
+  "device": "CPU"
+}

@@ -1,0 +1,33 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/5c0e2e3b059b4cb5a92984c585fba78f/motion/frame_0000.jpg"
+    }
+  ],
+  "metrics": {
+    "帧数": 16,
+    "轨迹 ID": 4,
+    "轨迹记录": 47
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "videos": [
+    {
+      "title": "处理结果视频",
+      "url": "/outputs/5c0e2e3b059b4cb5a92984c585fba78f/motion/tracking.mp4"
+    }
+  ],
+  "files": [
+    {
+      "title": "下载 tracks.csv",
+      "url": "/outputs/5c0e2e3b059b4cb5a92984c585fba78f/motion/tracks.csv"
+    }
+  ],
+  "elapsed": 8.017,
+  "module": "deep-sort",
+  "params": {
+    "frames": 16.0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "e9e8a6b1c5df4bd48cfac928770a01c2",
+  "module": "filters",
+  "title": "图像平滑与梯度",
+  "status": "completed",
+  "created": 1797991856.4700425,
+  "params": {
+    "operators": [
+      "均值",
+      "高斯",
+      "Sobel"
+    ],
+    "ksize": 3.0
+  },
+  "sample": {
+    "label": "带噪图",
+    "path": "sift/noise.png"
+  },
+  "started": 1797991856.4700425,
+  "elapsed": 0.034,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/e9e8a6b1c5df4bd48cfac928770a01c2/00.png"
+      },
+      {
+        "title": "均值",
+        "url": "/outputs/e9e8a6b1c5df4bd48cfac928770a01c2/01.png"
+      },
+      {
+        "title": "高斯",
+        "url": "/outputs/e9e8a6b1c5df4bd48cfac928770a01c2/02.png"
+      },
+      {
+        "title": "Sobel",
+        "url": "/outputs/e9e8a6b1c5df4bd48cfac928770a01c2/03.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "elapsed": 0.034,
+    "module": "filters",
+    "params": {
+      "operators": [
+        "均值",
+        "高斯",
+        "Sobel"
+      ],
+      "ksize": 3.0
+    }
+  }
+}

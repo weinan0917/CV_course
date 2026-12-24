@@ -1,0 +1,43 @@
+{
+  "id": "b46801d5283f4f2cb7c328bab04c9d85",
+  "module": "fcn",
+  "title": "全卷积语义分割",
+  "status": "completed",
+  "created": 1797995078.4914076,
+  "params": {
+    "model": "FCN32"
+  },
+  "sample": {
+    "label": "课程语义分割 · 骑行者",
+    "path": "fcn/rider.jpg"
+  },
+  "started": 1797995078.4914076,
+  "elapsed": 0.061,
+  "result": {
+    "images": [
+      {
+        "title": "原课程示例输入",
+        "url": "/outputs/b46801d5283f4f2cb7c328bab04c9d85/00.png"
+      },
+      {
+        "title": "原课程真值标签",
+        "url": "/outputs/b46801d5283f4f2cb7c328bab04c9d85/01.png"
+      },
+      {
+        "title": "原课程 FCN32 分割结果",
+        "url": "/outputs/b46801d5283f4f2cb7c328bab04c9d85/02.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [],
+    "plots": [],
+    "notes": [
+      "当前缺少本地 FCN32 权重。以上图像来自原课程随包示例。"
+    ],
+    "elapsed": 0.061,
+    "module": "fcn",
+    "params": {
+      "model": "FCN32"
+    }
+  }
+}

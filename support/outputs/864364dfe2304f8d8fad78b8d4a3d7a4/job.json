@@ -1,0 +1,56 @@
+{
+  "id": "864364dfe2304f8d8fad78b8d4a3d7a4",
+  "module": "facenet",
+  "title": "FaceNet 人脸嵌入",
+  "status": "completed",
+  "created": 1797956861.4887934,
+  "params": {
+    "threshold": 1,
+    "operation": "多人检测"
+  },
+  "sample": {
+    "label": "课程三人合照",
+    "path": "faces/2008_002506.jpg"
+  },
+  "started": 1797956861.4893277,
+  "elapsed": 1.143,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/864364dfe2304f8d8fad78b8d4a3d7a4/00.png"
+      },
+      {
+        "title": "多人脸检测",
+        "url": "/outputs/864364dfe2304f8d8fad78b8d4a3d7a4/01.png"
+      },
+      {
+        "title": "人脸 1 · 五点对齐",
+        "url": "/outputs/864364dfe2304f8d8fad78b8d4a3d7a4/02.png"
+      },
+      {
+        "title": "人脸 2 · 五点对齐",
+        "url": "/outputs/864364dfe2304f8d8fad78b8d4a3d7a4/03.png"
+      },
+      {
+        "title": "人脸 3 · 五点对齐",
+        "url": "/outputs/864364dfe2304f8d8fad78b8d4a3d7a4/04.png"
+      }
+    ],
+    "metrics": {
+      "检测人脸": 3
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [
+      "FaceNet 使用原作者 VGGFace2 权重的 PyTorch 移植；检测与对齐统一由 RetinaFace 完成，因此不等同于原版 MTCNN 预处理的距离。",
+      "尚无此模型的已完成实验报告。"
+    ],
+    "elapsed": 1.143,
+    "module": "facenet",
+    "params": {
+      "threshold": 1,
+      "operation": "多人检测"
+    }
+  }
+}

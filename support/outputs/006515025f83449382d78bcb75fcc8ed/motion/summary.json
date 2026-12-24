@@ -1,0 +1,33 @@
+{
+  "experiment": "I3D 人体行为识别",
+  "mode": "pretrained_inference",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\03-archery.mp4",
+  "elapsed_seconds": 11.596,
+  "frames": 240,
+  "sampled_frames": 240,
+  "top5": [
+    {
+      "label": "archery",
+      "probability": 1.0
+    },
+    {
+      "label": "throwing axe",
+      "probability": 2.2183997531750183e-13
+    },
+    {
+      "label": "yawning",
+      "probability": 4.942783822980805e-21
+    },
+    {
+      "label": "javelin throw",
+      "probability": 5.339147426571209e-22
+    },
+    {
+      "label": "golf driving",
+      "probability": 2.3838450433076247e-23
+    }
+  ],
+  "device": "cpu",
+  "model": "Inception-I3D RGB Kinetics-400",
+  "sampling": "First 10 seconds; three 64-frame windows; repeat final frame for short clips"
+}

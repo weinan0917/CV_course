@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>CV 实验平台</title>
+  <link rel="stylesheet" href="/static/style.css?v=10">
+  <script src="/static/app.js?v=10" defer></script>
+</head>
+<body>
+  <aside class="sidebar" aria-label="平台导航">
+    <a href="/basics" class="brand"><span class="brand-mark" aria-hidden="true">CV</span><span>CV 实验平台</span></a>
+    <button id="search-open" class="search-launch" type="button"><span>查找实验</span><kbd>Ctrl K</kbd></button>
+    <nav id="main-nav" aria-label="内容分区">
+      <a href="/basics" data-group="basics"><span class="nav-icon" aria-hidden="true"></span><span>课程基础</span><span class="count"></span></a>
+      <a href="/models" data-group="models"><span class="nav-icon" aria-hidden="true"></span><span>模型展示</span><span class="count"></span></a>
+      <a href="/extension" data-group="extension"><span class="nav-icon" aria-hidden="true"></span><span>拓展延伸</span><span class="count"></span></a>
+    </nav>
+    <div class="sidebar-bottom"><span class="live-dot" aria-hidden="true"></span><span id="server-state">连接中</span></div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar">
+      <button id="menu-toggle" class="icon-button" aria-label="展开平台导航" aria-expanded="false" type="button"></button>
+      <div class="breadcrumb"><span id="breadcrumb">课程基础</span><span aria-hidden="true">/</span><b id="crumb-module"></b></div>
+      <div class="top-actions">
+        <button id="history-open" class="toolbar-button" type="button">运行记录</button>
+        <button id="fullscreen" class="icon-button" title="切换全屏" aria-label="切换全屏" type="button"></button>
+      </div>
+    </header>
+    <div class="site-grid">
+      <main id="content"><div class="loading">正在加载实验…</div></main>
+      <aside class="index-rail">
+        <div class="index-heading">实验目录</div>
+        <nav id="module-nav" class="module-nav" aria-label="实验目录"></nav>
+      </aside>
+    </div>
+  </div>
+  <div id="toast" role="alert" hidden></div>
+  <dialog id="search-dialog" class="popup-dialog">
+    <div class="dialog-header"><h2>查找实验</h2><button class="dialog-close icon-button" aria-label="关闭搜索">×</button></div>
+    <input id="search-field" type="search" aria-label="按实验名称或模型查找" placeholder="输入实验名称或模型">
+    <nav id="search-results" aria-label="搜索结果"></nav>
+  </dialog>
+  <dialog id="history-dialog" class="popup-dialog">
+    <div class="dialog-header"><h2>运行记录</h2><button class="dialog-close icon-button" aria-label="关闭运行记录">×</button></div>
+    <div id="history-list"></div>
+  </dialog>
+  <dialog id="image-dialog"><button class="dialog-close icon-button" aria-label="关闭图片">×</button><img alt="放大的实验图像"><p></p></dialog>
+</body>
+</html>

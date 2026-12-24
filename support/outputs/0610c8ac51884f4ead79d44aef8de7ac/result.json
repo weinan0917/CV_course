@@ -1,0 +1,41 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/0610c8ac51884f4ead79d44aef8de7ac/00.png"
+    },
+    {
+      "title": "第 1 级联 · 1516 个候选",
+      "url": "/outputs/0610c8ac51884f4ead79d44aef8de7ac/01.png"
+    },
+    {
+      "title": "第 2 级联 · 33 个候选",
+      "url": "/outputs/0610c8ac51884f4ead79d44aef8de7ac/02.png"
+    },
+    {
+      "title": "第 3 级联 · 2 个候选",
+      "url": "/outputs/0610c8ac51884f4ead79d44aef8de7ac/03.png"
+    },
+    {
+      "title": "三级联 NMS 结果",
+      "url": "/outputs/0610c8ac51884f4ead79d44aef8de7ac/04.png"
+    }
+  ],
+  "metrics": {
+    "第1级候选": 1516,
+    "第2级候选": 33,
+    "第3级候选": 2
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [
+    "加载原课程 Notebook 保存的 2 / 10 / 25 个 Haar 弱分类器，共 37 个。逐级筛选使用同一图像金字塔候选。",
+    "尚无此模型的已完成实验报告。"
+  ],
+  "elapsed": 0.124,
+  "module": "viola",
+  "params": {
+    "step": 4,
+    "scale": 1.3
+  }
+}

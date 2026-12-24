@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/58c087644edc4874a1f42d6a28be6644/00.png"
+    },
+    {
+      "title": "五点对齐人脸 1",
+      "url": "/outputs/58c087644edc4874a1f42d6a28be6644/01.png"
+    }
+  ],
+  "metrics": {
+    "登记名称": "browser_test_c8fd686f",
+    "参考照片": 1,
+    "检测人脸": 1,
+    "图库身份": 1
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [
+    "阈值是可调演示参数，未知人脸低于阈值会拒识。图库和图片仅保存在本地 support 目录。",
+    "尚无此模型的已完成实验报告。"
+  ],
+  "elapsed": 0.214,
+  "module": "arcface",
+  "params": {
+    "threshold": 0.4,
+    "operation": "登记",
+    "identity": "browser_test_c8fd686f"
+  }
+}

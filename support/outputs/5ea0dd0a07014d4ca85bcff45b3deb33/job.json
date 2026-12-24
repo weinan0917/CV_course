@@ -1,0 +1,53 @@
+{
+  "id": "5ea0dd0a07014d4ca85bcff45b3deb33",
+  "module": "transforms",
+  "title": "灰度与几何变换",
+  "status": "completed",
+  "created": 1797991850.8663514,
+  "params": {
+    "mode": "RGB",
+    "operation": "仿射",
+    "base": 2.0,
+    "gamma": 0.65,
+    "matrix": "1,0.15,15,-0.1,1,20",
+    "alpha": 0.6,
+    "beta": 0.4
+  },
+  "sample": {
+    "label": "米粒",
+    "path": "basic/rice.png"
+  },
+  "started": 1797991850.8663514,
+  "elapsed": 0.028,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/5ea0dd0a07014d4ca85bcff45b3deb33/00.png"
+      },
+      {
+        "title": "灰度图",
+        "url": "/outputs/5ea0dd0a07014d4ca85bcff45b3deb33/01.png"
+      },
+      {
+        "title": "变换结果",
+        "url": "/outputs/5ea0dd0a07014d4ca85bcff45b3deb33/02.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "elapsed": 0.028,
+    "module": "transforms",
+    "params": {
+      "mode": "RGB",
+      "operation": "仿射",
+      "base": 2.0,
+      "gamma": 0.65,
+      "matrix": "1,0.15,15,-0.1,1,20",
+      "alpha": 0.6,
+      "beta": 0.4
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/d2154302cd5b4c3ca73d22897263ca6a/motion/prediction.jpg"
+    }
+  ],
+  "metrics": {
+    "帧数": 65
+  },
+  "tables": [
+    {
+      "title": "I3D 动作概率",
+      "columns": [
+        "类别",
+        "概率"
+      ],
+      "rows": [
+        [
+          "archery",
+          1.0
+        ],
+        [
+          "throwing axe",
+          0.0
+        ],
+        [
+          "yawning",
+          0.0
+        ],
+        [
+          "exercising arm",
+          0.0
+        ],
+        [
+          "disc golfing",
+          0.0
+        ]
+      ]
+    }
+  ],
+  "plots": [],
+  "notes": [],
+  "videos": [
+    {
+      "title": "处理结果视频",
+      "url": "/outputs/d2154302cd5b4c3ca73d22897263ca6a/motion/classified.mp4"
+    }
+  ],
+  "files": [],
+  "elapsed": 6.421,
+  "module": "i3d",
+  "params": {
+    "frames": 65.0
+  }
+}

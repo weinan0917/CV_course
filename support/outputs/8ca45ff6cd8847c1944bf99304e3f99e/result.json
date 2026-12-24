@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/8ca45ff6cd8847c1944bf99304e3f99e/motion/comparison_0000.jpg"
+    }
+  ],
+  "metrics": {
+    "帧数": 24,
+    "关节点": 17
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "videos": [
+    {
+      "title": "处理结果视频",
+      "url": "/outputs/8ca45ff6cd8847c1944bf99304e3f99e/motion/joints.mp4"
+    }
+  ],
+  "files": [
+    {
+      "title": "下载 joint_trajectories.csv",
+      "url": "/outputs/8ca45ff6cd8847c1944bf99304e3f99e/motion/joint_trajectories.csv"
+    }
+  ],
+  "elapsed": 6.345,
+  "module": "joint-kalman",
+  "params": {
+    "frames": 24.0
+  }
+}

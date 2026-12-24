@@ -1,0 +1,11 @@
+{
+  "experiment": "AlphaPose 人体姿态识别",
+  "mode": "pretrained_inference",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\01-person-1.jpg",
+  "elapsed_seconds": 16.068,
+  "images": 1,
+  "people": 4,
+  "model": "AlphaPose FastPose ResNet50 COCO-17",
+  "detector": "YOLOv5s",
+  "device": "cpu"
+}

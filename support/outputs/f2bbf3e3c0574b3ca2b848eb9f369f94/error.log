@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\backend\app.py", line 150, in execute
+    RUNNERS[module](a,b,params,r,data)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\faces.py", line 32, in facenet
+    a=small(a,900);d,crops,v=face_vectors(a);r.image('输入图像',a);r.image('多人脸检测',draw_boxes(a,d));r.data['metrics']['检测人脸']=len(d)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\faces.py", line 29, in face_vectors
+    return d,crops,network('facenet')(torch.from_numpy(x)).numpy()
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\deep.py", line 23, in network
+    net.load_state_dict(torch.load(S/'weights'/weight,map_location='cpu',weights_only=True),strict=True);return net.eval()
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\torch\nn\modules\module.py", line 2584, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for InceptionResnetV1:
+	Unexpected key(s) in state_dict: "logits.weight", "logits.bias". 

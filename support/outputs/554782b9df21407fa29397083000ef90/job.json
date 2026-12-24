@@ -1,0 +1,14 @@
+{
+  "id": "554782b9df21407fa29397083000ef90",
+  "module": "arcface",
+  "title": "人脸识别工作台",
+  "status": "failed",
+  "created": 1797954853.501934,
+  "params": {
+    "threshold": 0.4,
+    "operation": "识别",
+    "identity": "sample_A"
+  },
+  "started": 1797954853.501934,
+  "error": "图库为空，请先登记参考人脸"
+}

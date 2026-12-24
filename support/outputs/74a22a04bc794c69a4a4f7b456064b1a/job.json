@@ -1,0 +1,38 @@
+{
+  "id": "74a22a04bc794c69a4a4f7b456064b1a",
+  "module": "openpose",
+  "title": "OpenPose 人体姿态",
+  "status": "completed",
+  "created": 1797992004.780189,
+  "params": {
+    "frames": 120.0
+  },
+  "sample": {
+    "label": "姿态图 A",
+    "path": "motion/01-person-1.jpg"
+  },
+  "started": 1797992028.0887053,
+  "elapsed": 11.916,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/74a22a04bc794c69a4a4f7b456064b1a/motion/rendered/01-person-1_rendered.png"
+      }
+    ],
+    "metrics": {
+      "处理项": 1,
+      "人体检测数": 4
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [],
+    "files": [],
+    "elapsed": 11.916,
+    "module": "openpose",
+    "params": {
+      "frames": 120.0
+    }
+  }
+}

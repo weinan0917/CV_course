@@ -1,0 +1,1 @@
+{"images": [{"title": "算法输出 1", "file": "motion/flow_0000.jpg"}], "videos": [{"title": "处理结果视频", "file": "motion/flow.mp4"}], "files": [{"title": "下载 motion.csv", "file": "motion/motion.csv"}], "metrics": {"输入帧": 150, "输出帧": 149}}

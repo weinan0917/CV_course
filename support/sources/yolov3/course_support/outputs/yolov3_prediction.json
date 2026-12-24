@@ -1,0 +1,36 @@
+{
+  "image": "imgs/dog-cycle-car.png",
+  "count": 3,
+  "detections": [
+    {
+      "class_id": 1,
+      "confidence": 0.9937,
+      "box_xyxy": [
+        87,
+        104,
+        453,
+        336
+      ]
+    },
+    {
+      "class_id": 7,
+      "confidence": 0.883503,
+      "box_xyxy": [
+        372,
+        69,
+        542,
+        131
+      ]
+    },
+    {
+      "class_id": 16,
+      "confidence": 0.999602,
+      "box_xyxy": [
+        98,
+        178,
+        253,
+        420
+      ]
+    }
+  ]
+}

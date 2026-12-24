@@ -1,0 +1,31 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/aaddbea3d1e34bfcbbfa46a55072ceeb/00.png"
+    },
+    {
+      "title": "灰度图",
+      "url": "/outputs/aaddbea3d1e34bfcbbfa46a55072ceeb/01.png"
+    },
+    {
+      "title": "变换结果",
+      "url": "/outputs/aaddbea3d1e34bfcbbfa46a55072ceeb/02.png"
+    }
+  ],
+  "metrics": {},
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "elapsed": 0.059,
+  "module": "transforms",
+  "params": {
+    "mode": "RGB",
+    "operation": "仿射",
+    "base": 2.0,
+    "gamma": 0.65,
+    "matrix": "1,0.15,15,-0.1,1,20",
+    "alpha": 0.6,
+    "beta": 0.4
+  }
+}

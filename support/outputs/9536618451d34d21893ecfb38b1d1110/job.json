@@ -1,0 +1,45 @@
+{
+  "id": "9536618451d34d21893ecfb38b1d1110",
+  "module": "transforms",
+  "title": "灰度与几何变换",
+  "status": "completed",
+  "created": 1797954726.5852082,
+  "params": {
+    "mode": "RGB",
+    "operation": "灰度",
+    "base": 2.0,
+    "gamma": 0.65,
+    "matrix": "1,0.15,15,-0.1,1,20",
+    "alpha": 0.6,
+    "beta": 0.4
+  },
+  "started": 1797954726.5852082,
+  "elapsed": 0.055,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/9536618451d34d21893ecfb38b1d1110/00.png"
+      },
+      {
+        "title": "灰度图",
+        "url": "/outputs/9536618451d34d21893ecfb38b1d1110/01.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "elapsed": 0.055,
+    "module": "transforms",
+    "params": {
+      "mode": "RGB",
+      "operation": "灰度",
+      "base": 2.0,
+      "gamma": 0.65,
+      "matrix": "1,0.15,15,-0.1,1,20",
+      "alpha": 0.6,
+      "beta": 0.4
+    }
+  }
+}

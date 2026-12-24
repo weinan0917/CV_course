@@ -1,0 +1,45 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/bf51017ad0924c8ca7d6b58e1bde0254/00.png"
+    },
+    {
+      "title": "截取 ROI",
+      "url": "/outputs/bf51017ad0924c8ca7d6b58e1bde0254/01.png"
+    },
+    {
+      "title": "移动 ROI 后",
+      "url": "/outputs/bf51017ad0924c8ca7d6b58e1bde0254/02.png"
+    }
+  ],
+  "metrics": {
+    "宽度": 450,
+    "高度": 300,
+    "通道": 3
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "pixel": {
+    "x": 40,
+    "y": 40,
+    "values": [
+      210,
+      213,
+      217
+    ],
+    "order": "B,G,R"
+  },
+  "elapsed": 0.021,
+  "module": "pixels",
+  "params": {
+    "mode": "RGB",
+    "operation": "移动 ROI",
+    "x": 40.0,
+    "y": 40.0,
+    "value": "0,0,255",
+    "roi": "20,20,120,120",
+    "destination": "160,160,260,260"
+  }
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\backend\app.py", line 150, in execute
+    RUNNERS[module](a,b,params,r,data)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\faces.py", line 73, in arcface
+    if not identities:raise ValueError('图库为空，请先登记参考人脸')
+ValueError: 图库为空，请先登记参考人脸

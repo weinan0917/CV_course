@@ -1,0 +1,69 @@
+{
+  "id": "4af6867dace241e68a9e9cdeaffe930e",
+  "module": "yolov1",
+  "title": "YOLO v1 网格检测",
+  "status": "completed",
+  "created": 1797957167.2660494,
+  "params": {
+    "confidence": 0.15
+  },
+  "sample": {
+    "label": "课程几何图形 · 责任网格",
+    "path": "shapes/0320.png"
+  },
+  "started": 1797957167.2660494,
+  "elapsed": 0.028,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/4af6867dace241e68a9e9cdeaffe930e/00.png"
+      },
+      {
+        "title": "7 × 7 网格",
+        "url": "/outputs/4af6867dace241e68a9e9cdeaffe930e/01.png"
+      },
+      {
+        "title": "原课程样例真值框",
+        "url": "/outputs/4af6867dace241e68a9e9cdeaffe930e/02.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [
+      {
+        "title": "样例目标的责任网格",
+        "columns": [
+          "类别",
+          "列（从 0 起）",
+          "行（从 0 起）"
+        ],
+        "rows": [
+          [
+            "triangle",
+            5,
+            2
+          ],
+          [
+            "ellipse",
+            2,
+            4
+          ],
+          [
+            "rectangle",
+            4,
+            3
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [
+      "当前缺少本地 YOLO v1 权重。责任网格由课程样例真值框计算。"
+    ],
+    "elapsed": 0.028,
+    "module": "yolov1",
+    "params": {
+      "confidence": 0.15
+    }
+  }
+}

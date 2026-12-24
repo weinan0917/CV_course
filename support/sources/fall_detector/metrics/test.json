@@ -1,0 +1,169 @@
+{
+  "videos": 75,
+  "subjects": 3,
+  "threshold": 0.94,
+  "alarm_consecutive": 2,
+  "labeled_windows": 6307,
+  "evaluated_windows": 5832,
+  "pose_coverage": 0.9246868558744252,
+  "window_fall_or_fallen": {
+    "accuracy": 0.946159122085048,
+    "precision": 0.9407467532467533,
+    "recall": 0.8278571428571428,
+    "specificity": 0.983528880866426,
+    "f1": 0.8806990881458967,
+    "balanced_accuracy": 0.9056930118617844,
+    "average_precision": 0.945271870557248,
+    "tp": 1159,
+    "fp": 73,
+    "fn": 241,
+    "tn": 4359
+  },
+  "three_state_confusion_normal_fall_fallen": [
+    [
+      4233,
+      170,
+      29
+    ],
+    [
+      94,
+      439,
+      101
+    ],
+    [
+      38,
+      33,
+      695
+    ]
+  ],
+  "fall_events": {
+    "events": 45,
+    "detected": 44,
+    "recall": 0.9777777777777777,
+    "precision": 0.6666666666666666,
+    "detected_during_active_fall": 44,
+    "detected_within_1s_of_onset": 41,
+    "median_delay_s": 0.5061888457300276,
+    "total_alarm_episodes": 66,
+    "false_alarms_on_normal_activity": 14,
+    "false_alarms_on_adl_videos": 14,
+    "adl_video_minutes": 7.0222222222222195,
+    "false_alarms_per_adl_minute": 1.9936708860759502
+  },
+  "model": {
+    "architecture": "motionbert_lite",
+    "width": 64,
+    "history_frames": 12,
+    "decision_stride": 2,
+    "sample_hz": 15,
+    "epoch": 14
+  },
+  "by_source": {
+    "GMDCSA24": {
+      "videos": 42,
+      "subjects": 1,
+      "threshold": 0.94,
+      "alarm_consecutive": 2,
+      "labeled_windows": 2423,
+      "evaluated_windows": 2355,
+      "pose_coverage": 0.9719356170037144,
+      "window_fall_or_fallen": {
+        "accuracy": 0.9401273885350319,
+        "precision": 0.9296235679214403,
+        "recall": 0.8528528528528528,
+        "specificity": 0.9745411486086442,
+        "f1": 0.889584964761159,
+        "balanced_accuracy": 0.9136970007307486,
+        "average_precision": 0.9386284656202875,
+        "tp": 568,
+        "fp": 43,
+        "fn": 98,
+        "tn": 1646
+      },
+      "three_state_confusion_normal_fall_fallen": [
+        [
+          1607,
+          56,
+          26
+        ],
+        [
+          46,
+          197,
+          58
+        ],
+        [
+          13,
+          7,
+          345
+        ]
+      ],
+      "fall_events": {
+        "events": 21,
+        "detected": 21,
+        "recall": 1.0,
+        "precision": 0.6363636363636364,
+        "detected_during_active_fall": 21,
+        "detected_within_1s_of_onset": 18,
+        "median_delay_s": 0.48476777777777746,
+        "total_alarm_episodes": 33,
+        "false_alarms_on_normal_activity": 7,
+        "false_alarms_on_adl_videos": 7,
+        "adl_video_minutes": 3.0444444444444447,
+        "false_alarms_per_adl_minute": 2.2992700729927007
+      }
+    },
+    "le2i": {
+      "videos": 33,
+      "subjects": 2,
+      "threshold": 0.94,
+      "alarm_consecutive": 2,
+      "labeled_windows": 3884,
+      "evaluated_windows": 3477,
+      "pose_coverage": 0.895211122554068,
+      "window_fall_or_fallen": {
+        "accuracy": 0.9502444636180616,
+        "precision": 0.9516908212560387,
+        "recall": 0.8051771117166212,
+        "specificity": 0.98906306963179,
+        "f1": 0.8723247232472324,
+        "balanced_accuracy": 0.8971200906742056,
+        "average_precision": 0.9479382390110831,
+        "tp": 591,
+        "fp": 30,
+        "fn": 143,
+        "tn": 2713
+      },
+      "three_state_confusion_normal_fall_fallen": [
+        [
+          2626,
+          114,
+          3
+        ],
+        [
+          48,
+          242,
+          43
+        ],
+        [
+          25,
+          26,
+          350
+        ]
+      ],
+      "fall_events": {
+        "events": 24,
+        "detected": 23,
+        "recall": 0.9583333333333334,
+        "precision": 0.696969696969697,
+        "detected_during_active_fall": 23,
+        "detected_within_1s_of_onset": 23,
+        "median_delay_s": 0.5170000000000003,
+        "total_alarm_episodes": 33,
+        "false_alarms_on_normal_activity": 7,
+        "false_alarms_on_adl_videos": 7,
+        "adl_video_minutes": 3.977777777777778,
+        "false_alarms_per_adl_minute": 1.759776536312849
+      }
+    }
+  }
+}

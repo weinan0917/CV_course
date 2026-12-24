@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\backend\app.py", line 92, in execute
+    a=read_image(first) if first else None;b=read_image(second) if second else None;r=Result(job);RUNNERS[module](a,b,params,r,data)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\deep.py", line 134, in bovw
+    bundle=joblib.load(S/'weights/bovw.joblib');chosen=p['features']
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\joblib\numpy_pickle.py", line 741, in load
+    with open(filename, "rb") as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\weights\\bovw.joblib'

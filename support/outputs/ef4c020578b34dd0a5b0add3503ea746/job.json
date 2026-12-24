@@ -1,0 +1,13 @@
+{
+  "id": "ef4c020578b34dd0a5b0add3503ea746",
+  "module": "facenet",
+  "title": "FaceNet 人脸嵌入",
+  "status": "failed",
+  "created": 1796294696.3655524,
+  "params": {
+    "threshold": 1,
+    "operation": "单人比对"
+  },
+  "started": 1796294696.368121,
+  "error": "No module named 'requests'"
+}

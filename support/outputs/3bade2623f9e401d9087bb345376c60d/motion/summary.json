@@ -1,0 +1,12 @@
+{
+  "experiment": "OpenPose 人体姿态识别",
+  "mode": "pretrained_inference",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\02-person-2.jpg",
+  "elapsed_seconds": 0.984,
+  "items": 1,
+  "people_item_detections": 3,
+  "model": "OpenPose BODY_25",
+  "net_resolution": "-1x160",
+  "device": "OpenPose native build backend",
+  "binary": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\sources\\motion_labs\\02_openpose\\support\\openpose\\bin\\OpenPoseDemo.exe"
+}

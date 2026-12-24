@@ -1,0 +1,49 @@
+{
+  "id": "b2b0be6e12094926a007e312b2b471ba",
+  "module": "deep-sort",
+  "title": "YOLOv5 与 Deep SORT 多目标跟踪",
+  "status": "completed",
+  "created": 1797957236.93528,
+  "params": {
+    "frames": 24.0
+  },
+  "sample": {
+    "label": "课程道路视频",
+    "path": "motion/07-vtest.mp4"
+  },
+  "started": 1797957236.93528,
+  "elapsed": 20.181,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/b2b0be6e12094926a007e312b2b471ba/motion/frame_0000.jpg"
+      }
+    ],
+    "metrics": {
+      "帧数": 24,
+      "轨迹 ID": 5,
+      "轨迹记录": 80
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [
+      {
+        "title": "处理结果视频",
+        "url": "/outputs/b2b0be6e12094926a007e312b2b471ba/motion/tracking.mp4"
+      }
+    ],
+    "files": [
+      {
+        "title": "下载 tracks.csv",
+        "url": "/outputs/b2b0be6e12094926a007e312b2b471ba/motion/tracks.csv"
+      }
+    ],
+    "elapsed": 20.181,
+    "module": "deep-sort",
+    "params": {
+      "frames": 24.0
+    }
+  }
+}

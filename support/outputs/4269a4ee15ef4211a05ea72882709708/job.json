@@ -1,0 +1,16 @@
+{
+  "id": "4269a4ee15ef4211a05ea72882709708",
+  "module": "bev-registration",
+  "title": "SIFT BEV 点云配准",
+  "status": "running",
+  "created": 1797992037.0606349,
+  "params": {
+    "window": 31.0
+  },
+  "sample": {
+    "label": "转弯",
+    "path": "extension/bev/turn-a.png",
+    "path2": "extension/bev/turn-b.png"
+  },
+  "started": 1797992095.3690658
+}

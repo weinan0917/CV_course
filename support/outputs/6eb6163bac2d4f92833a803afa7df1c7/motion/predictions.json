@@ -1,0 +1,22 @@
+[
+  {
+    "label": "archery",
+    "probability": 1.0
+  },
+  {
+    "label": "throwing axe",
+    "probability": 5.336711094198164e-14
+  },
+  {
+    "label": "yawning",
+    "probability": 2.725701782003586e-25
+  },
+  {
+    "label": "exercising arm",
+    "probability": 5.236640111457838e-28
+  },
+  {
+    "label": "disc golfing",
+    "probability": 4.682705164003464e-29
+  }
+]

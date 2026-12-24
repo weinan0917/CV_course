@@ -1,0 +1,24 @@
+
+# Large assets and all model weights are stored with Git LFS.
+"support/sources/motion_labs/01_alphapose/pretrained/fast_res50_256x192.pth" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/02_openpose/pretrained/pose/body_25/pose_iter_584000.caffemodel" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/02_openpose/support/openpose/bin/Spinnakerd_v140.dll" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/02_openpose/support/openpose/bin/opencv_world420.dll" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/02_openpose/support/openpose/bin/opencv_world420d.dll" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/03_i3d/pretrained/rgb_imagenet.pt" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/support/pretrained/yolov5s.pt" filter=lfs diff=lfs merge=lfs -text
+"support/sources/motion_labs/support/upstream/deep_sort_realtime/embedder/weights/mobilenetv2_bottleneck_wts.pt" filter=lfs diff=lfs merge=lfs -text
+"support/sources/retinaface/weights/mobilenet0.25_Final.pth" filter=lfs diff=lfs merge=lfs -text
+"support/sources/yolov3/course_support/outputs/yolov3_cpu_one_batch.pth" filter=lfs diff=lfs merge=lfs -text
+"support/sources/yolov3/weights/yolov3.weights" filter=lfs diff=lfs merge=lfs -text
+"support/weights/arcface.onnx" filter=lfs diff=lfs merge=lfs -text
+"support/weights/cifar100_resnet18.pth" filter=lfs diff=lfs merge=lfs -text
+"support/weights/facenet_original.pb" filter=lfs diff=lfs merge=lfs -text
+"support/weights/facenet_vggface2.pt" filter=lfs diff=lfs merge=lfs -text
+"support/weights/fall/best.pt" filter=lfs diff=lfs merge=lfs -text
+"support/weights/fasterrcnn_coco.pth" filter=lfs diff=lfs merge=lfs -text
+"support/weights/lenet.pth" filter=lfs diff=lfs merge=lfs -text
+"support/weights/maskrcnn_coco.pth" filter=lfs diff=lfs merge=lfs -text
+"support/weights/vgg16_encoder.h5" filter=lfs diff=lfs merge=lfs -text
+"support/weights/yolo11/improved.pt" filter=lfs diff=lfs merge=lfs -text
+"support/weights/yolo11/original.pt" filter=lfs diff=lfs merge=lfs -text

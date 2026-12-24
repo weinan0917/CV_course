@@ -1,0 +1,1 @@
+{"images": [{"title": "算法输出 1", "file": "motion/comparison_0000.jpg"}], "videos": [{"title": "处理结果视频", "file": "motion/joints.mp4"}], "files": [{"title": "下载 joint_trajectories.csv", "file": "motion/joint_trajectories.csv"}], "metrics": {"帧数": 16, "关节点": 17}}

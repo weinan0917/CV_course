@@ -1,0 +1,33 @@
+{
+  "experiment": "I3D 人体行为识别",
+  "mode": "pretrained_inference",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\03-basketball.mp4",
+  "elapsed_seconds": 10.729,
+  "frames": 141,
+  "sampled_frames": 141,
+  "top5": [
+    {
+      "label": "shooting basketball",
+      "probability": 0.6909343600273132
+    },
+    {
+      "label": "dodgeball",
+      "probability": 0.1443079560995102
+    },
+    {
+      "label": "passing American football (not in game)",
+      "probability": 0.054271429777145386
+    },
+    {
+      "label": "dribbling basketball",
+      "probability": 0.043218616396188736
+    },
+    {
+      "label": "catching or throwing softball",
+      "probability": 0.041956886649131775
+    }
+  ],
+  "device": "cpu",
+  "model": "Inception-I3D RGB Kinetics-400",
+  "sampling": "First 10 seconds; three 64-frame windows; repeat final frame for short clips"
+}

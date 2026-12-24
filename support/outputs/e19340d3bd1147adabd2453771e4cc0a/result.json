@@ -1,0 +1,50 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/e19340d3bd1147adabd2453771e4cc0a/00.png"
+    },
+    {
+      "title": "HOG 梯度方向",
+      "url": "/outputs/e19340d3bd1147adabd2453771e4cc0a/01.png"
+    },
+    {
+      "title": "窗口检测结果",
+      "url": "/outputs/e19340d3bd1147adabd2453771e4cc0a/02.png"
+    }
+  ],
+  "metrics": {
+    "扫描窗口": 821,
+    "保留目标": 6
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "report": {
+    "model": "HOG + YCrCb spatial/histogram + LinearSVC",
+    "seed": 42,
+    "train_count": 14208,
+    "test": {
+      "count": 3552,
+      "accuracy": 0.9912725225225225,
+      "confusion": [
+        [
+          1780,
+          14
+        ],
+        [
+          17,
+          1741
+        ]
+      ]
+    },
+    "split_note": "stratified image split; adjacent video frames may be correlated"
+  },
+  "elapsed": 4.566,
+  "module": "vehicle",
+  "params": {
+    "step": 24,
+    "threshold": 0.75,
+    "method": "HOG + SVM"
+  }
+}

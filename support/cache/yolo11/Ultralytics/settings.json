@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\Acode\\AAHomeworks\\CV\\visualization\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "3aea281698f3c3933144c40a80825ed9ce3294c3674f5fa3e7d88e5670fcbda9",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

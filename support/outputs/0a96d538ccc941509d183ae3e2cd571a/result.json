@@ -1,0 +1,21 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/0a96d538ccc941509d183ae3e2cd571a/motion/pose.png"
+    }
+  ],
+  "metrics": {
+    "人体数": 4
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "videos": [],
+  "files": [],
+  "elapsed": 15.89,
+  "module": "alphapose",
+  "params": {
+    "frames": 120.0
+  }
+}

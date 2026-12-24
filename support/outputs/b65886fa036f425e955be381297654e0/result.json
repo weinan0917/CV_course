@@ -1,0 +1,41 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/b65886fa036f425e955be381297654e0/00.png"
+    },
+    {
+      "title": "像素位置",
+      "url": "/outputs/b65886fa036f425e955be381297654e0/01.png"
+    }
+  ],
+  "metrics": {
+    "宽度": 510,
+    "高度": 512,
+    "通道": 3
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "pixel": {
+    "x": 40,
+    "y": 40,
+    "values": [
+      80,
+      66,
+      167
+    ],
+    "order": "B,G,R"
+  },
+  "elapsed": 0.046,
+  "module": "pixels",
+  "params": {
+    "mode": "RGB",
+    "operation": "读取像素",
+    "x": 40.0,
+    "y": 40.0,
+    "value": "0,0,255",
+    "roi": "20,20,120,120",
+    "destination": "160,160,260,260"
+  }
+}

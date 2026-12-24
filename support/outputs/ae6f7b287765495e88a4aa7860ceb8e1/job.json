@@ -1,0 +1,56 @@
+{
+  "id": "ae6f7b287765495e88a4aa7860ceb8e1",
+  "module": "joint-kalman",
+  "title": "人体关节点卡尔曼跟踪",
+  "status": "completed",
+  "created": 1797995332.9413185,
+  "params": {
+    "frames": 120.0
+  },
+  "sample": {
+    "label": "课程姿态视频与配套关键点",
+    "path": "motion/06-pose.mp4"
+  },
+  "started": 1797995332.9430547,
+  "elapsed": 9.561,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/ae6f7b287765495e88a4aa7860ceb8e1/motion/comparison_0000.jpg"
+      },
+      {
+        "title": "算法输出 2",
+        "url": "/outputs/ae6f7b287765495e88a4aa7860ceb8e1/motion/comparison_0050.jpg"
+      },
+      {
+        "title": "算法输出 3",
+        "url": "/outputs/ae6f7b287765495e88a4aa7860ceb8e1/motion/comparison_0100.jpg"
+      }
+    ],
+    "metrics": {
+      "帧数": 120,
+      "关节点": 17
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [
+      {
+        "title": "处理结果视频",
+        "url": "/outputs/ae6f7b287765495e88a4aa7860ceb8e1/motion/joints.mp4"
+      }
+    ],
+    "files": [
+      {
+        "title": "下载 joint_trajectories.csv",
+        "url": "/outputs/ae6f7b287765495e88a4aa7860ceb8e1/motion/joint_trajectories.csv"
+      }
+    ],
+    "elapsed": 9.561,
+    "module": "joint-kalman",
+    "params": {
+      "frames": 120.0
+    }
+  }
+}

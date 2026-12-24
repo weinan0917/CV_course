@@ -1,0 +1,12 @@
+{
+  "id": "3452a28d96f04389aef7b5634b9ff013",
+  "module": "fcn",
+  "title": "全卷积语义分割",
+  "status": "failed",
+  "created": 1796294592.3322008,
+  "params": {
+    "model": "FCN32"
+  },
+  "started": 1796294592.3322008,
+  "error": "所需文件尚未就绪。"
+}

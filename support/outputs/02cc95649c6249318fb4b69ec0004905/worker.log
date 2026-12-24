@@ -1,0 +1,21 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1797944200.034273   31812 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1797944200.049127   30692 inference_feedback_manager.cc:121] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1797944200.075719    8356 landmark_projection_calculator.cc:81] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.
+9.680s  FALL DETECTED  score=1.000
+Usable decisions: 96, alarm episodes: 1
+[out#0/mp4 @ 000001c84c14fb00] Error opening output C:\Users\lenovo\AppData\Local\Temp\cv-video-a9496vyf\encoded.mp4: Permission denied
+Error opening output file C:\Users\lenovo\AppData\Local\Temp\cv-video-a9496vyf\encoded.mp4.
+Error opening output files: Permission denied
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\support\scripts\extended_worker.py", line 263, in <module>
+    main()
+  File "D:\Acode\AAHomeworks\CV\visualization\support\scripts\extended_worker.py", line 256, in main
+    result = fall(args.first, out)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\scripts\extended_worker.py", line 166, in fall
+    browser_video(raw, out / "skeleton.mp4")
+  File "D:\Acode\AAHomeworks\CV\visualization\support\scripts\extended_worker.py", line 46, in browser_video
+    subprocess.run(
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\env\\lib\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe', '-y', '-loglevel', 'error', '-i', 'D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\outputs\\02cc95649c6249318fb4b69ec0004905\\skeleton_raw.mp4', '-an', '-vf', 'pad=ceil(iw/2)*2:ceil(ih/2)*2', '-c:v', 'libx264', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', 'C:\\Users\\lenovo\\AppData\\Local\\Temp\\cv-video-a9496vyf\\encoded.mp4']' returned non-zero exit status 4294967283.

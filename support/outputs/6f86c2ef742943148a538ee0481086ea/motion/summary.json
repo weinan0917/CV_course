@@ -1,0 +1,16 @@
+{
+  "experiment": "Kalman Filter 卡尔曼滤波",
+  "mode": "classical_algorithm",
+  "input": "Original repository data",
+  "elapsed_seconds": 2.187,
+  "notebooks": [
+    {
+      "notebook": "Kalman-Filter-CV.ipynb",
+      "figures": 7,
+      "code_cells": 25
+    }
+  ],
+  "total_figures": 7,
+  "device": "CPU",
+  "repository": "balzer82/Kalman"
+}

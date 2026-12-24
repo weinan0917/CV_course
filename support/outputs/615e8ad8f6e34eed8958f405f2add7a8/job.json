@@ -1,0 +1,15 @@
+{
+  "id": "615e8ad8f6e34eed8958f405f2add7a8",
+  "module": "bovw",
+  "title": "视觉词袋分类",
+  "status": "failed",
+  "created": 1796294471.0689657,
+  "params": {
+    "features": [
+      "SIFT",
+      "ORB"
+    ]
+  },
+  "started": 1796294516.8263075,
+  "error": "所需文件尚未就绪。"
+}

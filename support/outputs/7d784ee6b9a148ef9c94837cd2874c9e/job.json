@@ -1,0 +1,75 @@
+{
+  "id": "7d784ee6b9a148ef9c94837cd2874c9e",
+  "module": "filters",
+  "title": "图像平滑与梯度",
+  "status": "completed",
+  "created": 1796294111.6050534,
+  "params": {
+    "operators": [
+      "均值",
+      "高斯",
+      "中值",
+      "Roberts",
+      "Prewitt",
+      "Sobel",
+      "Laplacian"
+    ],
+    "ksize": 3.0
+  },
+  "started": 1796294111.6050534,
+  "elapsed": 0.057,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/00.png"
+      },
+      {
+        "title": "均值",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/01.png"
+      },
+      {
+        "title": "高斯",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/02.png"
+      },
+      {
+        "title": "中值",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/03.png"
+      },
+      {
+        "title": "Roberts",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/04.png"
+      },
+      {
+        "title": "Prewitt",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/05.png"
+      },
+      {
+        "title": "Sobel",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/06.png"
+      },
+      {
+        "title": "Laplacian",
+        "url": "/outputs/7d784ee6b9a148ef9c94837cd2874c9e/07.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "elapsed": 0.057,
+    "module": "filters",
+    "params": {
+      "operators": [
+        "均值",
+        "高斯",
+        "中值",
+        "Roberts",
+        "Prewitt",
+        "Sobel",
+        "Laplacian"
+      ],
+      "ksize": 3.0
+    }
+  }
+}

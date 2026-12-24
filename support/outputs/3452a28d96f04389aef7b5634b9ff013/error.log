@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\backend\app.py", line 92, in execute
+    a=read_image(first) if first else None;b=read_image(second) if second else None;r=Result(job);RUNNERS[module](a,b,params,r,data)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\torch\utils\_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\deep.py", line 56, in fcn
+    name=p['model'].lower();net=network(name);a=small(a,480);inp=cv2.resize(a,(128,128)).astype(np.float32)-np.array([103.939,116.779,123.68],np.float32);pred=net(torch.from_numpy(inp.transpose(2,0,1))[None])[0].argmax(0).numpy().astype(np.uint8);pred=cv2.resize(pred,(a.shape[1],a.shape[0]),interpolation=cv2.INTER_NEAREST)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\deep.py", line 23, in network
+    net.load_state_dict(torch.load(S/'weights'/weight,map_location='cpu',weights_only=True),strict=True);return net.eval()
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\torch\serialization.py", line 1319, in load
+    with _open_file_like(f, "rb") as opened_file:
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\torch\serialization.py", line 659, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\env\lib\site-packages\torch\serialization.py", line 640, in __init__
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\weights\\fcn32.pth'

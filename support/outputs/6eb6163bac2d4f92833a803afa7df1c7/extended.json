@@ -1,0 +1,1 @@
+{"images": [{"title": "算法输出 1", "file": "motion/prediction.jpg"}], "videos": [{"title": "处理结果视频", "file": "motion/classified.mp4"}], "files": [], "metrics": {"帧数": 65}, "tables": [{"title": "I3D 动作概率", "columns": ["类别", "概率"], "rows": [["archery", 1.0], ["throwing axe", 0.0], ["yawning", 0.0], ["exercising arm", 0.0], ["disc golfing", 0.0]]}]}

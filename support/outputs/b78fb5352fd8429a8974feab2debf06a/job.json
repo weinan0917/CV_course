@@ -1,0 +1,63 @@
+{
+  "id": "b78fb5352fd8429a8974feab2debf06a",
+  "module": "pixels",
+  "title": "像素与图像通道",
+  "status": "completed",
+  "created": 1797994982.1740756,
+  "params": {
+    "mode": "RGB",
+    "operation": "读取像素",
+    "x": 40.0,
+    "y": 40.0,
+    "value": "0,0,255",
+    "roi": "20,20,120,120",
+    "destination": "160,160,260,260"
+  },
+  "sample": {
+    "label": "人像",
+    "path": "basic/lena.png"
+  },
+  "started": 1797994982.1740756,
+  "elapsed": 0.056,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/b78fb5352fd8429a8974feab2debf06a/00.png"
+      },
+      {
+        "title": "像素位置",
+        "url": "/outputs/b78fb5352fd8429a8974feab2debf06a/01.png"
+      }
+    ],
+    "metrics": {
+      "宽度": 510,
+      "高度": 512,
+      "通道": 3
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "pixel": {
+      "x": 40,
+      "y": 40,
+      "values": [
+        80,
+        66,
+        167
+      ],
+      "order": "B,G,R"
+    },
+    "elapsed": 0.056,
+    "module": "pixels",
+    "params": {
+      "mode": "RGB",
+      "operation": "读取像素",
+      "x": 40.0,
+      "y": 40.0,
+      "value": "0,0,255",
+      "roi": "20,20,120,120",
+      "destination": "160,160,260,260"
+    }
+  }
+}

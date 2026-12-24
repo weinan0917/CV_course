@@ -1,0 +1,82 @@
+{
+  "id": "a3acff4269f94ac0aadb9eb792d58831",
+  "module": "deconv",
+  "title": "转置卷积",
+  "status": "completed",
+  "created": 1797954746.9230702,
+  "params": {
+    "source": "矩阵示例",
+    "stride": 3.0,
+    "kernel": 1.0,
+    "weights": "1"
+  },
+  "started": 1797954746.9230702,
+  "elapsed": 0.016,
+  "result": {
+    "images": [
+      {
+        "title": "输入矩阵",
+        "url": "/outputs/a3acff4269f94ac0aadb9eb792d58831/00.png"
+      },
+      {
+        "title": "转置卷积输出",
+        "url": "/outputs/a3acff4269f94ac0aadb9eb792d58831/01.png"
+      }
+    ],
+    "metrics": {
+      "输入高度": 2,
+      "输出高度": 4,
+      "步长": 3,
+      "卷积核": 1
+    },
+    "tables": [
+      {
+        "title": "输出数值矩阵",
+        "columns": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            2.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            3.0,
+            0.0,
+            0.0,
+            4.0
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [
+      "输出尺寸 = (输入尺寸 − 1) × stride + kernel。使用无 padding、无额外 output_padding 的转置卷积。"
+    ],
+    "elapsed": 0.016,
+    "module": "deconv",
+    "params": {
+      "source": "矩阵示例",
+      "stride": 3.0,
+      "kernel": 1.0,
+      "weights": "1"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/e9d3798555414e8b9ee08af5509b7b92/00.png"
+    },
+    {
+      "title": "均值",
+      "url": "/outputs/e9d3798555414e8b9ee08af5509b7b92/01.png"
+    },
+    {
+      "title": "高斯",
+      "url": "/outputs/e9d3798555414e8b9ee08af5509b7b92/02.png"
+    },
+    {
+      "title": "Sobel",
+      "url": "/outputs/e9d3798555414e8b9ee08af5509b7b92/03.png"
+    }
+  ],
+  "metrics": {},
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "elapsed": 0.03,
+  "module": "filters",
+  "params": {
+    "operators": [
+      "均值",
+      "高斯",
+      "Sobel"
+    ],
+    "ksize": 3.0
+  }
+}

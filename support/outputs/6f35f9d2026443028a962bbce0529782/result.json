@@ -1,0 +1,27 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/6f35f9d2026443028a962bbce0529782/00.png"
+    },
+    {
+      "title": "灰度图",
+      "url": "/outputs/6f35f9d2026443028a962bbce0529782/01.png"
+    }
+  ],
+  "metrics": {},
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "elapsed": 0.05,
+  "module": "transforms",
+  "params": {
+    "mode": "RGB",
+    "operation": "灰度",
+    "base": 2.0,
+    "gamma": 0.65,
+    "matrix": "1,0.15,15,-0.1,1,20",
+    "alpha": 0.6,
+    "beta": 0.4
+  }
+}

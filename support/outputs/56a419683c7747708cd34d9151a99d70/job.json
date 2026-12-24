@@ -1,0 +1,33 @@
+{
+  "id": "56a419683c7747708cd34d9151a99d70",
+  "module": "alphapose",
+  "title": "AlphaPose 人体姿态",
+  "status": "completed",
+  "created": 1797943807.6510465,
+  "params": {
+    "frames": 120.0
+  },
+  "started": 1797943807.6510465,
+  "elapsed": 11.313,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/56a419683c7747708cd34d9151a99d70/motion/pose.png"
+      }
+    ],
+    "metrics": {
+      "人体数": 4
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [],
+    "files": [],
+    "elapsed": 11.313,
+    "module": "alphapose",
+    "params": {
+      "frames": 120.0
+    }
+  }
+}

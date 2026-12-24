@@ -1,0 +1,44 @@
+{
+  "id": "8b53f71fe9cc44538d1dab4ddaf4f7ea",
+  "module": "optical-flow",
+  "title": "Farnebäck 稠密光流",
+  "status": "completed",
+  "created": 1797955229.1425662,
+  "params": {
+    "frames": 16.0
+  },
+  "started": 1797955229.1425662,
+  "elapsed": 7.932,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/8b53f71fe9cc44538d1dab4ddaf4f7ea/motion/flow_0000.jpg"
+      }
+    ],
+    "metrics": {
+      "输入帧": 16,
+      "输出帧": 15
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [
+      {
+        "title": "处理结果视频",
+        "url": "/outputs/8b53f71fe9cc44538d1dab4ddaf4f7ea/motion/flow.mp4"
+      }
+    ],
+    "files": [
+      {
+        "title": "下载 motion.csv",
+        "url": "/outputs/8b53f71fe9cc44538d1dab4ddaf4f7ea/motion/motion.csv"
+      }
+    ],
+    "elapsed": 7.932,
+    "module": "optical-flow",
+    "params": {
+      "frames": 16.0
+    }
+  }
+}

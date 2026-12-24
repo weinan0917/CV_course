@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/6b79465a3ea84863ae52e686013c1de5/motion/flow_0000.jpg"
+    }
+  ],
+  "metrics": {
+    "输入帧": 24,
+    "输出帧": 23
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "videos": [
+    {
+      "title": "处理结果视频",
+      "url": "/outputs/6b79465a3ea84863ae52e686013c1de5/motion/flow.mp4"
+    }
+  ],
+  "files": [
+    {
+      "title": "下载 motion.csv",
+      "url": "/outputs/6b79465a3ea84863ae52e686013c1de5/motion/motion.csv"
+    }
+  ],
+  "elapsed": 8.181,
+  "module": "optical-flow",
+  "params": {
+    "frames": 24.0
+  }
+}

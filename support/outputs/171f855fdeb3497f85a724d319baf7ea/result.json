@@ -1,0 +1,348 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/171f855fdeb3497f85a724d319baf7ea/00.png"
+    },
+    {
+      "title": "模型输入 28 × 28",
+      "url": "/outputs/171f855fdeb3497f85a724d319baf7ea/01.png"
+    }
+  ],
+  "metrics": {
+    "预测类别": "7",
+    "置信度": "99.13%",
+    "模型参数": 61706
+  },
+  "tables": [
+    {
+      "title": "预测概率",
+      "columns": [
+        "类别",
+        "概率"
+      ],
+      "rows": [
+        [
+          "7",
+          0.991254
+        ],
+        [
+          "2",
+          0.006677
+        ],
+        [
+          "1",
+          0.001245
+        ],
+        [
+          "3",
+          0.000689
+        ],
+        [
+          "8",
+          7.4e-05
+        ],
+        [
+          "9",
+          4.2e-05
+        ],
+        [
+          "0",
+          8e-06
+        ],
+        [
+          "5",
+          6e-06
+        ],
+        [
+          "4",
+          5e-06
+        ],
+        [
+          "6",
+          0.0
+        ]
+      ]
+    }
+  ],
+  "plots": [
+    {
+      "title": "类别概率",
+      "x": [
+        "7",
+        "2",
+        "1",
+        "3",
+        "8",
+        "9",
+        "0",
+        "5",
+        "4",
+        "6"
+      ],
+      "series": [
+        {
+          "name": "概率",
+          "values": [
+            0.9912539124488831,
+            0.006676621735095978,
+            0.0012451084330677986,
+            0.0006892216624692082,
+            7.35612993594259e-05,
+            4.203962816973217e-05,
+            8.336179234902374e-06,
+            6.259422207222087e-06,
+            4.645294666261179e-06,
+            2.1277720918533305e-07
+          ]
+        }
+      ],
+      "kind": "bar"
+    },
+    {
+      "title": "训练与验证损失",
+      "x": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "series": [
+        {
+          "name": "loss",
+          "values": [
+            0.34219253803599964,
+            0.08889064069877971,
+            0.060305019864169036,
+            0.044433859476176174,
+            0.0368393656974489
+          ]
+        },
+        {
+          "name": "val_loss",
+          "values": [
+            0.13053013801574706,
+            0.07978621253967286,
+            0.060762045955657956,
+            0.052818747901916506,
+            0.047114317226409914
+          ]
+        }
+      ],
+      "kind": "line"
+    },
+    {
+      "title": "训练与验证指标",
+      "x": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "series": [
+        {
+          "name": "accuracy",
+          "values": [
+            0.9046,
+            0.9728363636363636,
+            0.9811636363636363,
+            0.9860727272727273,
+            0.9886181818181818
+          ]
+        },
+        {
+          "name": "val_accuracy",
+          "values": [
+            0.9624,
+            0.9756,
+            0.9798,
+            0.9834,
+            0.9844
+          ]
+        }
+      ],
+      "kind": "line"
+    }
+  ],
+  "notes": [],
+  "report": {
+    "model": "LeNet-5 PyTorch",
+    "source": "MNIST official train/test",
+    "seed": 42,
+    "train_count": 55000,
+    "validation_count": 5000,
+    "epochs": 5,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.34219253803599964,
+        "accuracy": 0.9046,
+        "val_loss": 0.13053013801574706,
+        "val_accuracy": 0.9624
+      },
+      {
+        "epoch": 2,
+        "loss": 0.08889064069877971,
+        "accuracy": 0.9728363636363636,
+        "val_loss": 0.07978621253967286,
+        "val_accuracy": 0.9756
+      },
+      {
+        "epoch": 3,
+        "loss": 0.060305019864169036,
+        "accuracy": 0.9811636363636363,
+        "val_loss": 0.060762045955657956,
+        "val_accuracy": 0.9798
+      },
+      {
+        "epoch": 4,
+        "loss": 0.044433859476176174,
+        "accuracy": 0.9860727272727273,
+        "val_loss": 0.052818747901916506,
+        "val_accuracy": 0.9834
+      },
+      {
+        "epoch": 5,
+        "loss": 0.0368393656974489,
+        "accuracy": 0.9886181818181818,
+        "val_loss": 0.047114317226409914,
+        "val_accuracy": 0.9844
+      }
+    ],
+    "test": {
+      "loss": 0.04047220002012327,
+      "accuracy": 0.9867,
+      "count": 10000,
+      "confusion": [
+        [
+          970,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          1133,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1025,
+          2,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          995,
+          0,
+          8,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          976,
+          0,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          0,
+          882,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          9,
+          4,
+          938,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          7,
+          10,
+          2,
+          3,
+          0,
+          0,
+          1003,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          1,
+          0,
+          2,
+          1,
+          962,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          0,
+          10,
+          4,
+          0,
+          3,
+          3,
+          983
+        ]
+      ]
+    },
+    "architecture": "LeNet(\n  (features): Sequential(\n    (0): Conv2d(1, 6, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2))\n    (1): Tanh()\n    (2): AvgPool2d(kernel_size=2, stride=2, padding=0)\n    (3): Conv2d(6, 16, kernel_size=(5, 5), stride=(1, 1))\n    (4): Tanh()\n    (5): AvgPool2d(kernel_size=2, stride=2, padding=0)\n  )\n  (classifier): Sequential(\n    (0): Flatten(start_dim=1, end_dim=-1)\n    (1): Linear(in_features=400, out_features=120, bias=True)\n    (2): Tanh()\n    (3): Linear(in_features=120, out_features=84, bias=True)\n    (4): Tanh()\n    (5): Linear(in_features=84, out_features=10, bias=True)\n  )\n)",
+    "parameters": 61706
+  },
+  "architecture": "LeNet(\n  (features): Sequential(\n    (0): Conv2d(1, 6, kernel_size=(5, 5), stride=(1, 1), padding=(2, 2))\n    (1): Tanh()\n    (2): AvgPool2d(kernel_size=2, stride=2, padding=0)\n    (3): Conv2d(6, 16, kernel_size=(5, 5), stride=(1, 1))\n    (4): Tanh()\n    (5): AvgPool2d(kernel_size=2, stride=2, padding=0)\n  )\n  (classifier): Sequential(\n    (0): Flatten(start_dim=1, end_dim=-1)\n    (1): Linear(in_features=400, out_features=120, bias=True)\n    (2): Tanh()\n    (3): Linear(in_features=120, out_features=84, bias=True)\n    (4): Tanh()\n    (5): Linear(in_features=84, out_features=10, bias=True)\n  )\n)",
+  "elapsed": 0.019,
+  "module": "lenet",
+  "params": {}
+}

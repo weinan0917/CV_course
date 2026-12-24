@@ -1,0 +1,13 @@
+{
+  "id": "f2bbf3e3c0574b3ca2b848eb9f369f94",
+  "module": "facenet",
+  "title": "FaceNet 人脸嵌入",
+  "status": "failed",
+  "created": 1797954850.434126,
+  "params": {
+    "threshold": 1,
+    "operation": "单人比对"
+  },
+  "started": 1797954850.4357357,
+  "error": "Error(s) in loading state_dict for InceptionResnetV1:\n\tUnexpected key(s) in state_dict: \"logits.weight\", \"logits.bias\". "
+}

@@ -1,0 +1,10 @@
+{
+  "id": "47d018e42d0e46ee8bc71395937d6da4",
+  "module": "fall-detection",
+  "title": "跌倒检测",
+  "status": "failed",
+  "created": 1797944019.9368203,
+  "params": {},
+  "started": 1797944116.3635428,
+  "error": "算法执行失败。请检查素材格式，并查看本地日志 support/outputs/47d018e42d0e46ee8bc71395937d6da4/worker.log。"
+}

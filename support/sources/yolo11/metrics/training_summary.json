@@ -1,0 +1,70 @@
+{
+  "packaged_at": "2026-12-20T06:24:56Z",
+  "mode": "vis",
+  "runs": {
+    "visdrone-baseline": {
+      "dataset": "visdrone",
+      "variant": "baseline",
+      "epochs": 100,
+      "imgsz": 640,
+      "batch": 16,
+      "seed": 42,
+      "workers": 4,
+      "final_metrics": {
+        "precision": 0.46707,
+        "recall": 0.33754,
+        "mAP50": 0.33308,
+        "mAP50-95": 0.18727
+      },
+      "best_epoch": 82,
+      "best_mAP50": 0.3369,
+      "best_mAP50-95": 0.19003,
+      "files": {
+        "best.pt": {
+          "bytes": 5523780,
+          "sha256": "d934362cec3a8355f48b261ac698000285b86aed06e9e86c59b53866ea59d9cf"
+        },
+        "last.pt": {
+          "bytes": 5523780,
+          "sha256": "811b9cf88e13e8cf6c2d6421a94ff4b3047ec7169fd4f0e8431887b777e32c15"
+        },
+        "results.csv": {
+          "bytes": 16364,
+          "sha256": "ee65dcbcbb67d48d6717085eb2f6ffe48e6181ad247f4d773ef2169c68f67b59"
+        }
+      }
+    },
+    "visdrone-p2_p3": {
+      "dataset": "visdrone",
+      "variant": "p2_p3",
+      "epochs": 100,
+      "imgsz": 640,
+      "batch": 16,
+      "seed": 42,
+      "workers": 4,
+      "final_metrics": {
+        "precision": 0.46141,
+        "recall": 0.33637,
+        "mAP50": 0.33053,
+        "mAP50-95": 0.18527
+      },
+      "best_epoch": 77,
+      "best_mAP50": 0.33706,
+      "best_mAP50-95": 0.18899,
+      "files": {
+        "best.pt": {
+          "bytes": 5475652,
+          "sha256": "a439daf04b0f0712505b262adf08fac13cda7b953fb85b112c7b0a3719823656"
+        },
+        "last.pt": {
+          "bytes": 5475652,
+          "sha256": "8311873d782436f953a54176ab9fd0d67a2175c99a3da1ec7a358bcdee22111a"
+        },
+        "results.csv": {
+          "bytes": 17954,
+          "sha256": "a8e358d9fb08581116bb0e27e9e05ae5953d9fcefa0c80ba21a395d13928c7f0"
+        }
+      }
+    }
+  }
+}

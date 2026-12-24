@@ -1,0 +1,49 @@
+{
+  "id": "60f6235587154036bb6c9e63a5cedbec",
+  "module": "arcface",
+  "title": "人脸识别工作台",
+  "status": "completed",
+  "created": 1797955148.0146978,
+  "params": {
+    "threshold": 0.4,
+    "operation": "两图验证",
+    "identity": "sample_A"
+  },
+  "started": 1797955177.0998514,
+  "elapsed": 1.764,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/60f6235587154036bb6c9e63a5cedbec/00.png"
+      },
+      {
+        "title": "第二张人脸",
+        "url": "/outputs/60f6235587154036bb6c9e63a5cedbec/01.png"
+      },
+      {
+        "title": "五点对齐人脸 1",
+        "url": "/outputs/60f6235587154036bb6c9e63a5cedbec/02.png"
+      }
+    ],
+    "metrics": {
+      "余弦相似度": 0.74449,
+      "判定": "同一身份",
+      "检测人脸": 1,
+      "图库身份": 0
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [
+      "阈值是可调演示参数，未知人脸低于阈值会拒识。图库和图片仅保存在本地 support 目录。",
+      "尚无此模型的已完成实验报告。"
+    ],
+    "elapsed": 1.764,
+    "module": "arcface",
+    "params": {
+      "threshold": 0.4,
+      "operation": "两图验证",
+      "identity": "sample_A"
+    }
+  }
+}

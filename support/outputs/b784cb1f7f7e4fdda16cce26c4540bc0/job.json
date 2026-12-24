@@ -1,0 +1,57 @@
+{
+  "id": "b784cb1f7f7e4fdda16cce26c4540bc0",
+  "module": "kalman",
+  "title": "卡尔曼滤波",
+  "status": "completed",
+  "created": 1797955260.4788916,
+  "params": {
+    "notebook": "Kalman-Filter-CV.ipynb"
+  },
+  "started": 1797955260.4794106,
+  "elapsed": 11.939,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_01.png"
+      },
+      {
+        "title": "算法输出 2",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_02.png"
+      },
+      {
+        "title": "算法输出 3",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_03.png"
+      },
+      {
+        "title": "算法输出 4",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_04.png"
+      },
+      {
+        "title": "算法输出 5",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_05.png"
+      },
+      {
+        "title": "算法输出 6",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_06.png"
+      },
+      {
+        "title": "算法输出 7",
+        "url": "/outputs/b784cb1f7f7e4fdda16cce26c4540bc0/motion/Kalman-Filter-CV/figure_07.png"
+      }
+    ],
+    "metrics": {
+      "图表数": 7
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [],
+    "files": [],
+    "elapsed": 11.939,
+    "module": "kalman",
+    "params": {
+      "notebook": "Kalman-Filter-CV.ipynb"
+    }
+  }
+}

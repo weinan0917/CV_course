@@ -1,0 +1,11 @@
+{
+  "experiment": "人体关节点卡尔曼跟踪",
+  "mode": "classical_algorithm",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\06-pose.mp4",
+  "elapsed_seconds": 4.937,
+  "frames": 120,
+  "joints": 17,
+  "filter": "Original Team-Neighborhood KF2d.process, dt=1 frame",
+  "input_keypoints": "Prepared OpenPose COCO-17 sample",
+  "device": "CPU"
+}

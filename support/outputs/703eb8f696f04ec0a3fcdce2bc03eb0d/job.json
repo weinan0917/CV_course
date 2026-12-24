@@ -1,0 +1,150 @@
+{
+  "id": "703eb8f696f04ec0a3fcdce2bc03eb0d",
+  "module": "sift",
+  "title": "SIFT 特征与全景拼接",
+  "status": "completed",
+  "created": 1796127982.7278087,
+  "params": {
+    "engine": "Python 从零实现",
+    "sigma": 1.6,
+    "ratio": 0.75,
+    "ransac": 4,
+    "operation": "特征提取"
+  },
+  "started": 1796127982.7278087,
+  "elapsed": 55.302,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/00.png"
+      },
+      {
+        "title": "尺度空间 Gaussian 0",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/01.png"
+      },
+      {
+        "title": "尺度空间 Gaussian 1",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/02.png"
+      },
+      {
+        "title": "尺度空间 Gaussian 2",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/03.png"
+      },
+      {
+        "title": "尺度空间 Gaussian 3",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/04.png"
+      },
+      {
+        "title": "尺度空间 Gaussian 4",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/05.png"
+      },
+      {
+        "title": "DoG 0",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/06.png"
+      },
+      {
+        "title": "DoG 1",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/07.png"
+      },
+      {
+        "title": "DoG 2",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/08.png"
+      },
+      {
+        "title": "DoG 3",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/09.png"
+      },
+      {
+        "title": "梯度与边缘",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/10.png"
+      },
+      {
+        "title": "关键点与方向",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/11.png"
+      },
+      {
+        "title": "描述子矩阵（前 64 个）",
+        "url": "/outputs/703eb8f696f04ec0a3fcdce2bc03eb0d/12.png"
+      }
+    ],
+    "metrics": {
+      "关键点": 710,
+      "描述子维度": 128,
+      "使用 Python 实现": true
+    },
+    "tables": [
+      {
+        "title": "描述子摘要",
+        "columns": [
+          "编号",
+          "L2 范数",
+          "最大值"
+        ],
+        "rows": [
+          [
+            0,
+            512.08,
+            136.0
+          ],
+          [
+            1,
+            511.88,
+            130.0
+          ],
+          [
+            2,
+            512.31,
+            123.0
+          ],
+          [
+            3,
+            512.06,
+            138.0
+          ],
+          [
+            4,
+            512.18,
+            129.0
+          ],
+          [
+            5,
+            511.24,
+            159.0
+          ],
+          [
+            6,
+            512.01,
+            147.0
+          ],
+          [
+            7,
+            512.47,
+            134.0
+          ],
+          [
+            8,
+            511.73,
+            131.0
+          ],
+          [
+            9,
+            511.93,
+            148.0
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [],
+    "elapsed": 55.302,
+    "module": "sift",
+    "params": {
+      "engine": "Python 从零实现",
+      "sigma": 1.6,
+      "ratio": 0.75,
+      "ransac": 4,
+      "operation": "特征提取"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"images": [{"title": "算法输出 1", "file": "motion/frame_0000.jpg"}], "videos": [{"title": "处理结果视频", "file": "motion/tracking.mp4"}], "files": [{"title": "下载 tracks.csv", "file": "motion/tracks.csv"}], "metrics": {"帧数": 24, "轨迹 ID": 5, "轨迹记录": 80}}

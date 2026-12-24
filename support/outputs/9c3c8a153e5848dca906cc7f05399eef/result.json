@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/9c3c8a153e5848dca906cc7f05399eef/motion/rendered/02-person-2_rendered.png"
+    }
+  ],
+  "metrics": {
+    "处理项": 1,
+    "人体检测数": 3
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "videos": [],
+  "files": [],
+  "elapsed": 6.941,
+  "module": "openpose",
+  "params": {
+    "frames": 120.0
+  }
+}

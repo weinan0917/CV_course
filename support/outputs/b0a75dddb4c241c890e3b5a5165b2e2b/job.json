@@ -1,0 +1,44 @@
+{
+  "id": "b0a75dddb4c241c890e3b5a5165b2e2b",
+  "module": "joint-kalman",
+  "title": "人体关节点卡尔曼跟踪",
+  "status": "completed",
+  "created": 1797943831.8160946,
+  "params": {
+    "frames": 16.0
+  },
+  "started": 1797943831.8160946,
+  "elapsed": 2.612,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/b0a75dddb4c241c890e3b5a5165b2e2b/motion/comparison_0000.jpg"
+      }
+    ],
+    "metrics": {
+      "帧数": 16,
+      "关节点": 17
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "videos": [
+      {
+        "title": "处理结果视频",
+        "url": "/outputs/b0a75dddb4c241c890e3b5a5165b2e2b/motion/joints.mp4"
+      }
+    ],
+    "files": [
+      {
+        "title": "下载 joint_trajectories.csv",
+        "url": "/outputs/b0a75dddb4c241c890e3b5a5165b2e2b/motion/joint_trajectories.csv"
+      }
+    ],
+    "elapsed": 2.612,
+    "module": "joint-kalman",
+    "params": {
+      "frames": 16.0
+    }
+  }
+}

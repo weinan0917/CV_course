@@ -1,0 +1,57 @@
+{
+  "id": "cd91372e92114db7beba7449aaaab233",
+  "module": "pixels",
+  "title": "像素与图像通道",
+  "status": "completed",
+  "created": 1795707021.5144348,
+  "params": {
+    "mode": "灰度",
+    "operation": "读取像素",
+    "x": 40.0,
+    "y": 40.0,
+    "value": "0,0,255",
+    "roi": "20,20,120,120",
+    "destination": "160,160,260,260"
+  },
+  "started": 1795707021.5246866,
+  "elapsed": 0.028,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/cd91372e92114db7beba7449aaaab233/00.png"
+      },
+      {
+        "title": "像素位置",
+        "url": "/outputs/cd91372e92114db7beba7449aaaab233/01.png"
+      }
+    ],
+    "metrics": {
+      "宽度": 256,
+      "高度": 253,
+      "通道": 1
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "pixel": {
+      "x": 40,
+      "y": 40,
+      "values": [
+        109
+      ],
+      "order": "灰度"
+    },
+    "elapsed": 0.028,
+    "module": "pixels",
+    "params": {
+      "mode": "灰度",
+      "operation": "读取像素",
+      "x": 40.0,
+      "y": 40.0,
+      "value": "0,0,255",
+      "roi": "20,20,120,120",
+      "destination": "160,160,260,260"
+    }
+  }
+}

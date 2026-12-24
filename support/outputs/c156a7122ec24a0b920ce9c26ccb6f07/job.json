@@ -1,0 +1,68 @@
+{
+  "id": "c156a7122ec24a0b920ce9c26ccb6f07",
+  "module": "vehicle",
+  "title": "滑动窗口车辆检测",
+  "status": "completed",
+  "created": 1797957167.7492545,
+  "params": {
+    "step": 24,
+    "threshold": 0.75,
+    "method": "HOG + SVM"
+  },
+  "sample": {
+    "label": "道路测试图 1",
+    "path": "vehicles/test1.jpg"
+  },
+  "started": 1797957167.7492545,
+  "elapsed": 4.805,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/c156a7122ec24a0b920ce9c26ccb6f07/00.png"
+      },
+      {
+        "title": "HOG 梯度方向",
+        "url": "/outputs/c156a7122ec24a0b920ce9c26ccb6f07/01.png"
+      },
+      {
+        "title": "窗口检测结果",
+        "url": "/outputs/c156a7122ec24a0b920ce9c26ccb6f07/02.png"
+      }
+    ],
+    "metrics": {
+      "扫描窗口": 821,
+      "保留目标": 10
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "report": {
+      "model": "HOG + YCrCb spatial/histogram + LinearSVC",
+      "seed": 42,
+      "train_count": 14208,
+      "test": {
+        "count": 3552,
+        "accuracy": 0.9912725225225225,
+        "confusion": [
+          [
+            1780,
+            14
+          ],
+          [
+            17,
+            1741
+          ]
+        ]
+      },
+      "split_note": "stratified image split; adjacent video frames may be correlated"
+    },
+    "elapsed": 4.805,
+    "module": "vehicle",
+    "params": {
+      "step": 24,
+      "threshold": 0.75,
+      "method": "HOG + SVM"
+    }
+  }
+}

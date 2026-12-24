@@ -1,0 +1,72 @@
+{
+  "id": "006515025f83449382d78bcb75fcc8ed",
+  "module": "i3d",
+  "title": "I3D 人体行为识别",
+  "status": "completed",
+  "created": 1797995222.2265031,
+  "params": {
+    "frames": 240.0
+  },
+  "sample": {
+    "label": "射箭",
+    "path": "motion/03-archery.mp4"
+  },
+  "started": 1797995222.2265031,
+  "elapsed": 16.256,
+  "result": {
+    "images": [
+      {
+        "title": "算法输出 1",
+        "url": "/outputs/006515025f83449382d78bcb75fcc8ed/motion/prediction.jpg"
+      }
+    ],
+    "metrics": {
+      "帧数": 240
+    },
+    "tables": [
+      {
+        "title": "I3D 动作概率",
+        "columns": [
+          "类别",
+          "概率"
+        ],
+        "rows": [
+          [
+            "archery",
+            1.0
+          ],
+          [
+            "throwing axe",
+            0.0
+          ],
+          [
+            "yawning",
+            0.0
+          ],
+          [
+            "javelin throw",
+            0.0
+          ],
+          [
+            "golf driving",
+            0.0
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [],
+    "videos": [
+      {
+        "title": "处理结果视频",
+        "url": "/outputs/006515025f83449382d78bcb75fcc8ed/motion/classified.mp4"
+      }
+    ],
+    "files": [],
+    "elapsed": 16.256,
+    "module": "i3d",
+    "params": {
+      "frames": 240.0
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "b00531cd99a24a31b9594a5840c1cff2",
+  "module": "canny",
+  "title": "Canny 边缘分割",
+  "status": "completed",
+  "created": 1797991928.7645874,
+  "params": {
+    "sigma": 1.0,
+    "low": 30.0,
+    "high": 60.0
+  },
+  "sample": {
+    "label": "课程实景",
+    "path": "course4/mecca06.jpg"
+  },
+  "started": 1797991928.7645874,
+  "elapsed": 0.039,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/00.png"
+      },
+      {
+        "title": "灰度图",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/01.png"
+      },
+      {
+        "title": "高斯平滑",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/02.png"
+      },
+      {
+        "title": "X 方向梯度",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/03.png"
+      },
+      {
+        "title": "Y 方向梯度",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/04.png"
+      },
+      {
+        "title": "梯度幅值",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/05.png"
+      },
+      {
+        "title": "非极大值抑制",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/06.png"
+      },
+      {
+        "title": "双阈值图",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/07.png"
+      },
+      {
+        "title": "滞后连接",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/08.png"
+      },
+      {
+        "title": "边缘区域分割",
+        "url": "/outputs/b00531cd99a24a31b9594a5840c1cff2/09.png"
+      }
+    ],
+    "metrics": {
+      "边缘像素": 3980,
+      "连通区域": 23
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "elapsed": 0.039,
+    "module": "canny",
+    "params": {
+      "sigma": 1.0,
+      "low": 30.0,
+      "high": 60.0
+    }
+  }
+}

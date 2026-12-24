@@ -1,0 +1,115 @@
+{
+  "id": "ad28a53988eb422cbf38d35e77b73ee6",
+  "module": "slic",
+  "title": "SLIC 超像素",
+  "status": "completed",
+  "created": 1797957148.1528368,
+  "params": {
+    "k": 200.0,
+    "m": 20.0,
+    "compare": "不对比",
+    "values": "5,20,40"
+  },
+  "sample": {
+    "label": "课程 Lenna",
+    "path": "course4/Lenna.png"
+  },
+  "started": 1797957148.1528368,
+  "elapsed": 2.026,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/00.png"
+      },
+      {
+        "title": "loop0 · 边界变化 100.0%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/01.png"
+      },
+      {
+        "title": "loop1 · 边界变化 9.1%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/02.png"
+      },
+      {
+        "title": "loop2 · 边界变化 4.5%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/03.png"
+      },
+      {
+        "title": "loop3 · 边界变化 3.5%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/04.png"
+      },
+      {
+        "title": "loop4 · 边界变化 2.9%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/05.png"
+      },
+      {
+        "title": "loop5 · 边界变化 2.4%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/06.png"
+      },
+      {
+        "title": "loop6 · 边界变化 1.9%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/07.png"
+      },
+      {
+        "title": "loop7 · 边界变化 1.5%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/08.png"
+      },
+      {
+        "title": "loop8 · 边界变化 1.2%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/09.png"
+      },
+      {
+        "title": "loop9 · 边界变化 1.1%",
+        "url": "/outputs/ad28a53988eb422cbf38d35e77b73ee6/10.png"
+      }
+    ],
+    "metrics": {},
+    "tables": [],
+    "plots": [
+      {
+        "title": "像素标签变化比例",
+        "x": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "series": [
+          {
+            "name": "变化率",
+            "values": [
+              1,
+              0.09107638888888889,
+              0.04534722222222222,
+              0.035173611111111114,
+              0.029149305555555557,
+              0.02407986111111111,
+              0.019131944444444444,
+              0.014583333333333334,
+              0.012291666666666666,
+              0.010833333333333334
+            ]
+          }
+        ],
+        "kind": "line"
+      }
+    ],
+    "notes": [
+      "每一张图来自同一次迭代的真实状态。初期边界从网格向颜色边缘移动，随后标签变化通常减少。"
+    ],
+    "elapsed": 2.026,
+    "module": "slic",
+    "params": {
+      "k": 200.0,
+      "m": 20.0,
+      "compare": "不对比",
+      "values": "5,20,40"
+    }
+  }
+}

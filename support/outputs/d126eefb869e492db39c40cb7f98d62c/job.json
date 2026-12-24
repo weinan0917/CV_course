@@ -1,0 +1,72 @@
+{
+  "id": "d126eefb869e492db39c40cb7f98d62c",
+  "module": "vehicle",
+  "title": "滑动窗口车辆检测",
+  "status": "completed",
+  "created": 1797956855.346619,
+  "params": {
+    "step": 24,
+    "threshold": 0.75,
+    "method": "模板匹配"
+  },
+  "sample": {
+    "label": "道路图 1 · 车辆模板搭配",
+    "path": "vehicles/test1.jpg",
+    "path2": "vehicles/test1-template.png"
+  },
+  "started": 1797956855.346619,
+  "elapsed": 4.597,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/d126eefb869e492db39c40cb7f98d62c/00.png"
+      },
+      {
+        "title": "模板",
+        "url": "/outputs/d126eefb869e492db39c40cb7f98d62c/01.png"
+      },
+      {
+        "title": "模板响应图",
+        "url": "/outputs/d126eefb869e492db39c40cb7f98d62c/02.png"
+      },
+      {
+        "title": "窗口检测结果",
+        "url": "/outputs/d126eefb869e492db39c40cb7f98d62c/03.png"
+      }
+    ],
+    "metrics": {
+      "保留目标": 1
+    },
+    "tables": [],
+    "plots": [],
+    "notes": [],
+    "report": {
+      "model": "HOG + YCrCb spatial/histogram + LinearSVC",
+      "seed": 42,
+      "train_count": 14208,
+      "test": {
+        "count": 3552,
+        "accuracy": 0.9912725225225225,
+        "confusion": [
+          [
+            1780,
+            14
+          ],
+          [
+            17,
+            1741
+          ]
+        ]
+      },
+      "split_note": "stratified image split; adjacent video frames may be correlated"
+    },
+    "elapsed": 4.597,
+    "module": "vehicle",
+    "params": {
+      "step": 24,
+      "threshold": 0.75,
+      "method": "模板匹配"
+    }
+  }
+}

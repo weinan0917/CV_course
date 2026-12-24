@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\backend\app.py", line 95, in execute
+    run_extended(module,first,second,params,r)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\extended.py", line 57, in run_extended
+    relative = f"support/outputs/{result.folder.name}/worker.log"
+RuntimeError: 算法执行失败。请检查素材格式，并查看本地日志 support/outputs/c5796d60cf9646c49001fd70a2de5d24/worker.log。

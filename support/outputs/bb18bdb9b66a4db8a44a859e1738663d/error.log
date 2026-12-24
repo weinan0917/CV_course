@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\Acode\AAHomeworks\CV\visualization\backend\app.py", line 147, in execute
+    run_extended(module,first,second,params,r)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\extended.py", line 74, in run_extended
+    contents = run_subprocess(module, first, second, result)
+  File "D:\Acode\AAHomeworks\CV\visualization\support\runtime\extended.py", line 65, in run_subprocess
+    raise RuntimeError(f"算法执行失败。请检查素材格式，并查看本地日志 {relative}。")
+RuntimeError: 算法执行失败。请检查素材格式，并查看本地日志 support/outputs/bb18bdb9b66a4db8a44a859e1738663d/worker.log。

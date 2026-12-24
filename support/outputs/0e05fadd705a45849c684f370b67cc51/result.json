@@ -1,0 +1,56 @@
+{
+  "images": [
+    {
+      "title": "算法输出 1",
+      "url": "/outputs/0e05fadd705a45849c684f370b67cc51/motion/prediction.jpg"
+    }
+  ],
+  "metrics": {
+    "帧数": 65
+  },
+  "tables": [
+    {
+      "title": "I3D 动作概率",
+      "columns": [
+        "类别",
+        "概率"
+      ],
+      "rows": [
+        [
+          "shooting basketball",
+          0.9293
+        ],
+        [
+          "dribbling basketball",
+          0.0348
+        ],
+        [
+          "playing basketball",
+          0.0183
+        ],
+        [
+          "dodgeball",
+          0.011
+        ],
+        [
+          "passing American football (not in game)",
+          0.0032
+        ]
+      ]
+    }
+  ],
+  "plots": [],
+  "notes": [],
+  "videos": [
+    {
+      "title": "处理结果视频",
+      "url": "/outputs/0e05fadd705a45849c684f370b67cc51/motion/classified.mp4"
+    }
+  ],
+  "files": [],
+  "elapsed": 14.816,
+  "module": "i3d",
+  "params": {
+    "frames": 65.0
+  }
+}

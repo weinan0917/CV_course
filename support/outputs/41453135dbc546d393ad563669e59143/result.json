@@ -1,0 +1,58 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/00.png"
+    },
+    {
+      "title": "灰度图",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/01.png"
+    },
+    {
+      "title": "高斯平滑",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/02.png"
+    },
+    {
+      "title": "X 方向梯度",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/03.png"
+    },
+    {
+      "title": "Y 方向梯度",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/04.png"
+    },
+    {
+      "title": "梯度幅值",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/05.png"
+    },
+    {
+      "title": "非极大值抑制",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/06.png"
+    },
+    {
+      "title": "双阈值图",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/07.png"
+    },
+    {
+      "title": "滞后连接",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/08.png"
+    },
+    {
+      "title": "边缘区域分割",
+      "url": "/outputs/41453135dbc546d393ad563669e59143/09.png"
+    }
+  ],
+  "metrics": {
+    "边缘像素": 1546,
+    "连通区域": 1
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [],
+  "elapsed": 0.122,
+  "module": "canny",
+  "params": {
+    "sigma": 1.0,
+    "low": 30.0,
+    "high": 60.0
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "source": "Parameters recorded in the original supplied notebook, not retrained",
+  "source_notebook_sha256": "6144f6ed11b0264b427766cd7092f92c76b2b1fd8dfa6810f9c5510c8a506691",
+  "window_size": 15,
+  "sample_mean": 0.6983212232589722,
+  "sample_std": 0.19045677781105042,
+  "stages": {
+    "1st": [
+      {
+        "threshold": 4.731034517288208,
+        "polarity": -1,
+        "alpha": 2.4520918016268536,
+        "feature": {
+          "type": "Feature2v",
+          "x": 2,
+          "y": 4,
+          "width": 10,
+          "height": 4
+        }
+      },
+      {
+        "threshold": -3.2577762603759766,
+        "polarity": 1,
+        "alpha": 1.9849678025392439,
+        "feature": {
+          "type": "Feature2h",
+          "x": 1,
+          "y": 0,
+          "width": 2,
+          "height": 10
+        }
+      }
+    ],
+    "2nd": [
+      {
+        "threshold": 2.697524070739746,
+        "polarity": -1,
+        "alpha": 2.500014794802047,
+        "feature": {
+          "type": "Feature2v",
+          "x": 3,
+          "y": 4,
+          "width": 3,
+          "height": 4
+        }
+      },
+      {
+        "threshold": 2.718273639678955,
+        "polarity": -1,
+        "alpha": 1.9072547573445398,
+        "feature": {
+          "type": "Feature2h",
+          "x": 8,
+          "y": 1,
+          "width": 6,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -2.263363838195801,
+        "polarity": 1,
+        "alpha": 1.8097288816053978,
+        "feature": {
+          "type": "Feature3h",
+          "x": 7,
+          "y": 3,
+          "width": 3,
+          "height": 6
+        }
+      },
+      {
+        "threshold": -0.7470054626464844,
+        "polarity": 1,
+        "alpha": 1.8800325402234253,
+        "feature": {
+          "type": "Feature2v",
+          "x": 5,
+          "y": 13,
+          "width": 3,
+          "height": 2
+        }
+      },
+      {
+        "threshold": 1.680765151977539,
+        "polarity": -1,
+        "alpha": 2.1087113494119274,
+        "feature": {
+          "type": "Feature4",
+          "x": 7,
+          "y": 3,
+          "width": 4,
+          "height": 6
+        }
+      },
+      {
+        "threshold": -0.5187544822692871,
+        "polarity": -1,
+        "alpha": 1.5742000715624718,
+        "feature": {
+          "type": "Feature2v",
+          "x": 0,
+          "y": 0,
+          "width": 13,
+          "height": 4
+        }
+      },
+      {
+        "threshold": 0.2075028419494629,
+        "polarity": -1,
+        "alpha": 1.4801487751842242,
+        "feature": {
+          "type": "Feature2h",
+          "x": 6,
+          "y": 4,
+          "width": 4,
+          "height": 1
+        }
+      },
+      {
+        "threshold": 4.793289661407471,
+        "polarity": -1,
+        "alpha": 1.66195254102278,
+        "feature": {
+          "type": "Feature2h",
+          "x": 0,
+          "y": 0,
+          "width": 2,
+          "height": 13
+        }
+      },
+      {
+        "threshold": -1.4940109252929688,
+        "polarity": 1,
+        "alpha": 1.5187546163952987,
+        "feature": {
+          "type": "Feature4",
+          "x": 0,
+          "y": 2,
+          "width": 6,
+          "height": 4
+        }
+      },
+      {
+        "threshold": 0.7884902954101562,
+        "polarity": -1,
+        "alpha": 1.5401495800034963,
+        "feature": {
+          "type": "Feature2v",
+          "x": 7,
+          "y": 3,
+          "width": 4,
+          "height": 6
+        }
+      }
+    ],
+    "3rd": [
+      {
+        "threshold": 1.7015151977539062,
+        "polarity": -1,
+        "alpha": 2.542550127523093,
+        "feature": {
+          "type": "Feature2v",
+          "x": 9,
+          "y": 4,
+          "width": 2,
+          "height": 4
+        }
+      },
+      {
+        "threshold": 6.038299560546875,
+        "polarity": -1,
+        "alpha": 2.2009272323575204,
+        "feature": {
+          "type": "Feature2h",
+          "x": 10,
+          "y": 0,
+          "width": 4,
+          "height": 7
+        }
+      },
+      {
+        "threshold": -0.18675613403320312,
+        "polarity": 1,
+        "alpha": 1.7204232871439578,
+        "feature": {
+          "type": "Feature2v",
+          "x": 8,
+          "y": 13,
+          "width": 1,
+          "height": 2
+        }
+      },
+      {
+        "threshold": 0.8092565536499023,
+        "polarity": -1,
+        "alpha": 1.984026722870052,
+        "feature": {
+          "type": "Feature2h",
+          "x": 7,
+          "y": 3,
+          "width": 4,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -1.3431625366210938,
+        "polarity": 1,
+        "alpha": 1.8695988650569482,
+        "feature": {
+          "type": "Feature3h",
+          "x": 7,
+          "y": 5,
+          "width": 3,
+          "height": 5
+        }
+      },
+      {
+        "threshold": -1.9090153574943542,
+        "polarity": 1,
+        "alpha": 1.970750774732717,
+        "feature": {
+          "type": "Feature2h",
+          "x": 1,
+          "y": 1,
+          "width": 4,
+          "height": 2
+        }
+      },
+      {
+        "threshold": 0.24900221824645996,
+        "polarity": -1,
+        "alpha": 1.8931765177348336,
+        "feature": {
+          "type": "Feature2v",
+          "x": 4,
+          "y": 5,
+          "width": 1,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -0.7262539863586426,
+        "polarity": 1,
+        "alpha": 1.802375335401641,
+        "feature": {
+          "type": "Feature2h",
+          "x": 4,
+          "y": 13,
+          "width": 4,
+          "height": 1
+        }
+      },
+      {
+        "threshold": 0.06226062774658203,
+        "polarity": -1,
+        "alpha": 1.7326837441496634,
+        "feature": {
+          "type": "Feature2v",
+          "x": 7,
+          "y": 1,
+          "width": 5,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -6.683148384094238,
+        "polarity": 1,
+        "alpha": 1.4839038987404636,
+        "feature": {
+          "type": "Feature3v",
+          "x": 8,
+          "y": 2,
+          "width": 3,
+          "height": 6
+        }
+      },
+      {
+        "threshold": 0.062255859375,
+        "polarity": -1,
+        "alpha": 1.564596034580132,
+        "feature": {
+          "type": "Feature4",
+          "x": 3,
+          "y": 8,
+          "width": 4,
+          "height": 2
+        }
+      },
+      {
+        "threshold": 3.5275282859802246,
+        "polarity": -1,
+        "alpha": 1.5634067056285967,
+        "feature": {
+          "type": "Feature2h",
+          "x": 8,
+          "y": 13,
+          "width": 6,
+          "height": 2
+        }
+      },
+      {
+        "threshold": 0.5810089111328125,
+        "polarity": -1,
+        "alpha": 1.5539494705522987,
+        "feature": {
+          "type": "Feature2v",
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -0.3320026397705078,
+        "polarity": 1,
+        "alpha": 1.45438929756367,
+        "feature": {
+          "type": "Feature2h",
+          "x": 5,
+          "y": 4,
+          "width": 2,
+          "height": 1
+        }
+      },
+      {
+        "threshold": 0.0,
+        "polarity": 1,
+        "alpha": 1.6599346396681975,
+        "feature": {
+          "type": "Feature2h",
+          "x": 9,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        }
+      },
+      {
+        "threshold": -4.186740875244141,
+        "polarity": 1,
+        "alpha": 1.7884621887726844,
+        "feature": {
+          "type": "Feature3h",
+          "x": 7,
+          "y": 3,
+          "width": 3,
+          "height": 8
+        }
+      },
+      {
+        "threshold": -0.996002197265625,
+        "polarity": 1,
+        "alpha": 1.5270704890499656,
+        "feature": {
+          "type": "Feature2h",
+          "x": 13,
+          "y": 0,
+          "width": 2,
+          "height": 14
+        }
+      },
+      {
+        "threshold": 0.8300104141235352,
+        "polarity": -1,
+        "alpha": 1.5140925106547245,
+        "feature": {
+          "type": "Feature2v",
+          "x": 8,
+          "y": 3,
+          "width": 4,
+          "height": 6
+        }
+      },
+      {
+        "threshold": -0.3735036849975586,
+        "polarity": 1,
+        "alpha": 1.530617760039453,
+        "feature": {
+          "type": "Feature2h",
+          "x": 6,
+          "y": 10,
+          "width": 2,
+          "height": 3
+        }
+      },
+      {
+        "threshold": 1.245008945465088,
+        "polarity": -1,
+        "alpha": 1.59190294112795,
+        "feature": {
+          "type": "Feature2h",
+          "x": 6,
+          "y": 4,
+          "width": 6,
+          "height": 1
+        }
+      },
+      {
+        "threshold": -0.12450122833251953,
+        "polarity": 1,
+        "alpha": 1.402702534023545,
+        "feature": {
+          "type": "Feature2h",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 1
+        }
+      },
+      {
+        "threshold": 0.22825241088867188,
+        "polarity": -1,
+        "alpha": 1.6437305418594998,
+        "feature": {
+          "type": "Feature2v",
+          "x": 12,
+          "y": 2,
+          "width": 1,
+          "height": 4
+        }
+      },
+      {
+        "threshold": -0.062249600887298584,
+        "polarity": -1,
+        "alpha": 1.4091927851962578,
+        "feature": {
+          "type": "Feature2v",
+          "x": 2,
+          "y": 1,
+          "width": 10,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -0.5187549591064453,
+        "polarity": 1,
+        "alpha": 1.447527145349723,
+        "feature": {
+          "type": "Feature4",
+          "x": 3,
+          "y": 5,
+          "width": 4,
+          "height": 2
+        }
+      },
+      {
+        "threshold": -0.47724246978759766,
+        "polarity": 1,
+        "alpha": 1.5548333768613123,
+        "feature": {
+          "type": "Feature4",
+          "x": 3,
+          "y": 13,
+          "width": 4,
+          "height": 2
+        }
+      }
+    ]
+  }
+}

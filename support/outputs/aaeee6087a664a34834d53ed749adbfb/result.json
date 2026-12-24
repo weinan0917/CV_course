@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "title": "输入图像",
+      "url": "/outputs/aaeee6087a664a34834d53ed749adbfb/00.png"
+    },
+    {
+      "title": "多人脸检测",
+      "url": "/outputs/aaeee6087a664a34834d53ed749adbfb/01.png"
+    },
+    {
+      "title": "人脸 1 · 五点对齐",
+      "url": "/outputs/aaeee6087a664a34834d53ed749adbfb/02.png"
+    },
+    {
+      "title": "人脸 2 · 五点对齐",
+      "url": "/outputs/aaeee6087a664a34834d53ed749adbfb/03.png"
+    },
+    {
+      "title": "人脸 3 · 五点对齐",
+      "url": "/outputs/aaeee6087a664a34834d53ed749adbfb/04.png"
+    }
+  ],
+  "metrics": {
+    "检测人脸": 3
+  },
+  "tables": [],
+  "plots": [],
+  "notes": [
+    "FaceNet 使用原作者 VGGFace2 权重的 PyTorch 移植；检测与对齐统一由 RetinaFace 完成，因此不等同于原版 MTCNN 预处理的距离。",
+    "尚无此模型的已完成实验报告。"
+  ],
+  "elapsed": 0.968,
+  "module": "facenet",
+  "params": {
+    "threshold": 1,
+    "operation": "多人检测"
+  }
+}

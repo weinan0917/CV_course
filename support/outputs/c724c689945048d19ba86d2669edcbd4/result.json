@@ -1,0 +1,73 @@
+{
+  "images": [
+    {
+      "title": "输入 BEV｜左 A，右 B",
+      "url": "/outputs/c724c689945048d19ba86d2669edcbd4/input_bev.png"
+    },
+    {
+      "title": "原版｜几何内点",
+      "url": "/outputs/c724c689945048d19ba86d2669edcbd4/original_matches.png"
+    },
+    {
+      "title": "原版｜同画布对齐",
+      "url": "/outputs/c724c689945048d19ba86d2669edcbd4/original_overlay.png"
+    },
+    {
+      "title": "改进版｜几何内点",
+      "url": "/outputs/c724c689945048d19ba86d2669edcbd4/improved_matches.png"
+    },
+    {
+      "title": "改进版｜同画布对齐",
+      "url": "/outputs/c724c689945048d19ba86d2669edcbd4/improved_overlay.png"
+    },
+    {
+      "title": "改进版｜扩展画布拼接",
+      "url": "/outputs/c724c689945048d19ba86d2669edcbd4/mosaic.png"
+    }
+  ],
+  "metrics": {},
+  "tables": [
+    {
+      "title": "本次点云配准",
+      "columns": [
+        "版本",
+        "关键点 A",
+        "关键点 B",
+        "候选匹配",
+        "几何内点",
+        "真值正确内点",
+        "中位投影误差（m）"
+      ],
+      "rows": [
+        [
+          "原版",
+          2213,
+          2326,
+          187,
+          43,
+          0,
+          62.8895535381045
+        ],
+        [
+          "改进版",
+          2225,
+          2426,
+          292,
+          209,
+          208,
+          0.012778487317183083
+        ]
+      ]
+    }
+  ],
+  "plots": [],
+  "notes": [
+    "原版使用 PythonSIFT、FLANN、比率检验和 RANSAC 单应估计。",
+    "改进版采用局部纹理阈值、米制描述子、双向匹配和 SE(2) 刚体配准。"
+  ],
+  "elapsed": 184.056,
+  "module": "bev-registration",
+  "params": {
+    "window": 31.0
+  }
+}

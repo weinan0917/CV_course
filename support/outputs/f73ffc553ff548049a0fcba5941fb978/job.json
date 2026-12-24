@@ -1,0 +1,99 @@
+{
+  "id": "f73ffc553ff548049a0fcba5941fb978",
+  "module": "arcface",
+  "title": "人脸识别工作台",
+  "status": "completed",
+  "created": 1797956866.4184449,
+  "params": {
+    "threshold": 0.4,
+    "operation": "识别",
+    "identity": "sample_A"
+  },
+  "sample": {
+    "label": "三人合照 · 演示参考图库",
+    "path": "faces/2008_002506.jpg",
+    "path2": "faces/Anthony_Hopkins_0001.jpg"
+  },
+  "started": 1797956866.4184449,
+  "elapsed": 0.613,
+  "result": {
+    "images": [
+      {
+        "title": "查询原图",
+        "url": "/outputs/f73ffc553ff548049a0fcba5941fb978/00.png"
+      },
+      {
+        "title": "演示图库 · 参考原图",
+        "url": "/outputs/f73ffc553ff548049a0fcba5941fb978/01.png"
+      },
+      {
+        "title": "图库识别结果",
+        "url": "/outputs/f73ffc553ff548049a0fcba5941fb978/02.png"
+      },
+      {
+        "title": "五点对齐人脸 1",
+        "url": "/outputs/f73ffc553ff548049a0fcba5941fb978/03.png"
+      },
+      {
+        "title": "五点对齐人脸 2",
+        "url": "/outputs/f73ffc553ff548049a0fcba5941fb978/04.png"
+      },
+      {
+        "title": "五点对齐人脸 3",
+        "url": "/outputs/f73ffc553ff548049a0fcba5941fb978/05.png"
+      }
+    ],
+    "metrics": {
+      "检测人脸": 3,
+      "图库身份": 1
+    },
+    "tables": [
+      {
+        "title": "身份匹配",
+        "columns": [
+          "人脸",
+          "身份",
+          "最近参考",
+          "相似度",
+          "通过阈值"
+        ],
+        "rows": [
+          [
+            1,
+            "Unknown",
+            "课程样例 A",
+            0.00795,
+            false
+          ],
+          [
+            2,
+            "Unknown",
+            "课程样例 A",
+            -0.08232,
+            false
+          ],
+          [
+            3,
+            "Unknown",
+            "课程样例 A",
+            -0.11016,
+            false
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [
+      "本次识别使用课程参考图建立临时演示图库。",
+      "阈值是可调演示参数，未知人脸低于阈值会拒识。图库和图片仅保存在本地 support 目录。",
+      "尚无此模型的已完成实验报告。"
+    ],
+    "elapsed": 0.613,
+    "module": "arcface",
+    "params": {
+      "threshold": 0.4,
+      "operation": "识别",
+      "identity": "sample_A"
+    }
+  }
+}

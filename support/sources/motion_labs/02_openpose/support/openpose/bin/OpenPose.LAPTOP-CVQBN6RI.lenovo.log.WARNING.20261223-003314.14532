@@ -1,0 +1,4 @@
+Log file created at: 2026/12/23 00:33:14
+Running on machine: LAPTOP-CVQBN6RI
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W1223 00:33:14.600857  2952 upgrade_proto.cpp:72] Note that future Caffe releases will only support input layers and not input fields.

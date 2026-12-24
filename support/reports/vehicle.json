@@ -1,0 +1,20 @@
+{
+  "model": "HOG + YCrCb spatial/histogram + LinearSVC",
+  "seed": 42,
+  "train_count": 14208,
+  "test": {
+    "count": 3552,
+    "accuracy": 0.9912725225225225,
+    "confusion": [
+      [
+        1780,
+        14
+      ],
+      [
+        17,
+        1741
+      ]
+    ]
+  },
+  "split_note": "stratified image split; adjacent video frames may be correlated"
+}

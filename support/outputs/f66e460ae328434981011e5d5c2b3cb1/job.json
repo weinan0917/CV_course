@@ -1,0 +1,82 @@
+{
+  "id": "f66e460ae328434981011e5d5c2b3cb1",
+  "module": "maskrcnn",
+  "title": "Mask R-CNN 实例分割",
+  "status": "completed",
+  "created": 1797957153.4042053,
+  "params": {
+    "confidence": 0.65,
+    "mask_threshold": 0.5
+  },
+  "sample": {
+    "label": "课程实例分割图 1",
+    "path": "detection/2383514521_1fc8d7b0de_z.jpg"
+  },
+  "started": 1797957153.4042053,
+  "elapsed": 1.886,
+  "result": {
+    "images": [
+      {
+        "title": "输入图像",
+        "url": "/outputs/f66e460ae328434981011e5d5c2b3cb1/00.png"
+      },
+      {
+        "title": "RPN 候选区域（前 40）",
+        "url": "/outputs/f66e460ae328434981011e5d5c2b3cb1/01.png"
+      },
+      {
+        "title": "检测结果",
+        "url": "/outputs/f66e460ae328434981011e5d5c2b3cb1/02.png"
+      },
+      {
+        "title": "实例掩膜",
+        "url": "/outputs/f66e460ae328434981011e5d5c2b3cb1/03.png"
+      },
+      {
+        "title": "实例叠加",
+        "url": "/outputs/f66e460ae328434981011e5d5c2b3cb1/04.png"
+      }
+    ],
+    "metrics": {
+      "目标数量": 3,
+      "RPN 候选": 1000
+    },
+    "tables": [
+      {
+        "title": "目标列表",
+        "columns": [
+          "类别",
+          "置信度",
+          "XYXY"
+        ],
+        "rows": [
+          [
+            "zebra",
+            0.9991,
+            "[263.3999938964844, 230.0, 435.5, 361.5]"
+          ],
+          [
+            "giraffe",
+            0.9988,
+            "[182.1999969482422, 101.0999984741211, 273.70001220703125, 349.79998779296875]"
+          ],
+          [
+            "giraffe",
+            0.9633,
+            "[0.20000000298023224, 188.39999389648438, 21.5, 292.3999938964844]"
+          ]
+        ]
+      }
+    ],
+    "plots": [],
+    "notes": [
+      "尚无此模型的已完成实验报告。"
+    ],
+    "elapsed": 1.886,
+    "module": "maskrcnn",
+    "params": {
+      "confidence": 0.65,
+      "mask_threshold": 0.5
+    }
+  }
+}

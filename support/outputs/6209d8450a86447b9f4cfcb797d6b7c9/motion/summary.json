@@ -1,0 +1,12 @@
+{
+  "experiment": "YOLOv5 与 Deep SORT",
+  "mode": "pretrained_inference",
+  "input": "D:\\Acode\\AAHomeworks\\CV\\visualization\\support\\samples\\motion\\07-vtest.mp4",
+  "elapsed_seconds": 13.179,
+  "frames": 16,
+  "unique_track_ids": 4,
+  "track_rows": 47,
+  "device": "cpu",
+  "detector": "YOLOv5s v7.0",
+  "tracker": "Deep SORT realtime 1.3.2 / MobileNetV2"
+}
