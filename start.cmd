@@ -38,7 +38,6 @@ if not errorlevel 1 (
     "%PYTHON_EXE%" -I -B -m pip uninstall -y opencv-python opencv-contrib-python
     if errorlevel 1 exit /b 1
 )
-"%PYTHON_EXE%" -I -B -m pip install -r "%PROJECT_DIR%support\requirements.txt"
-if errorlevel 1 exit /b 1
-"%PYTHON_EXE%" -I -B -m pip install --no-deps facenet-pytorch==2.6.0
+echo Installing demo dependencies only. See README.md for full model dependencies.
+"%PYTHON_EXE%" -I -B -m pip install -r "%PROJECT_DIR%support\requirements_demo.txt"
 exit /b %errorlevel%

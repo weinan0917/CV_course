@@ -89,13 +89,15 @@ def cluster3d(a,b,p,r,data=None):
     r.image('输入图像',a);out=cv2.pyrMeanShiftFiltering(small(a,480),sp=float(p['bandwidth'])*8,sr=35,maxLevel=1);r.image('Mean Shift 图像分割',out)
 
 def deconv(a,b,p,r,data=None):
-    import torch
-    from torch.nn.functional import conv_transpose2d
     matrix=p['source']=='矩阵示例';x=np.array([[1,2],[3,4]],np.float32) if matrix else gray(small(a,160)).astype(np.float32)
     k=int(p['kernel']);v=numbers(p['weights'])
     if len(v)==1:v=np.full(k*k,v[0],np.float32)
     if len(v)!=k*k:raise ValueError('权重数量必须为 1 或等于卷积核的元素数')
-    kernel=v.reshape(k,k).astype(np.float32);out=conv_transpose2d(torch.from_numpy(x)[None,None],torch.from_numpy(kernel)[None,None],stride=int(p['stride']))[0,0].numpy()
+    kernel=v.reshape(k,k).astype(np.float32);stride=int(p['stride']);h,w=x.shape
+    out=np.zeros(((h-1)*stride+k,(w-1)*stride+k),np.float32)
+    for ky in range(k):
+        for kx in range(k):
+            out[ky:ky+h*stride:stride,kx:kx+w*stride:stride]+=x*kernel[ky,kx]
     r.image('输入矩阵' if matrix else '输入图像',x);r.image('转置卷积输出',out);r.data['metrics']={'输入高度':x.shape[0],'输出高度':out.shape[0],'步长':int(p['stride']),'卷积核':k}
     if matrix:r.table('输出数值矩阵',[str(i) for i in range(out.shape[1])],out.tolist())
     r.data['notes'].append('输出尺寸 = (输入尺寸 − 1) × stride + kernel。使用无 padding、无额外 output_padding 的转置卷积。')

@@ -1,6 +1,7 @@
 """Local FastAPI service, persistent experiment outputs, no external inference."""
 from pathlib import Path
-import sys,json,time,uuid,threading,traceback,zipfile,io,math
+import sys,json,time,uuid,threading,traceback,zipfile,io,math,importlib
+from importlib.metadata import PackageNotFoundError,version
 from collections import OrderedDict
 from hashlib import sha256
 from shutil import rmtree
@@ -15,8 +16,6 @@ from catalog import MODULES,BY_ID,MODEL_ASSETS
 from sample_sets import matching_examples
 from extended import MODES, media_upload, run_extended
 from classical import RUNNERS as C
-from deep import RUNNERS as D
-from faces import RUNNERS as F,gallery,GALLERY
 import numpy as np,cv2
 
 app=FastAPI(title='CV 实验平台',version='1.1.0')
@@ -24,7 +23,17 @@ for folder in ['outputs','samples','reports']:(S/folder).mkdir(exist_ok=True)
 app.mount('/static',StaticFiles(directory=ROOT/'frontend'),name='static')
 app.mount('/samples',StaticFiles(directory=S/'samples'),name='samples')
 app.mount('/outputs',StaticFiles(directory=S/'outputs'),name='outputs')
-RUNNERS={**C,**D,**F}
+def deferred_runner(module, name):
+    def run(*args, **kwargs):
+        return importlib.import_module(module).RUNNERS[name](*args, **kwargs)
+    return run
+
+FACE_MODULES={'retinaface','facenet','arcface','viola'}
+RUNNERS={**C,**{name:deferred_runner('faces' if name in FACE_MODULES else 'deep',name)
+               for name in BY_ID if name not in C and name not in MODES}}
+GALLERY=S/'datasets/gallery.json'
+
+def gallery():return load_json(GALLERY,{'model':'arcface-resnet100-onnx','identities':{}})
 model_pool=ThreadPoolExecutor(max_workers=1)
 basic_pool=ThreadPoolExecutor(max_workers=1)
 jobs={}
@@ -75,10 +84,11 @@ def catalog():return {'modules':MODULES,'groups':[{'id':'basics','title':'课程
 
 @app.get('/api/health')
 def health():
-    import torch
+    try:torch_version=version('torch')
+    except PackageNotFoundError:torch_version=None
     with lock:
         active_jobs=sum(j['status'] in ('queued','running') for j in jobs.values())
-    return {'status':'ok','python':sys.version.split()[0],'torch':torch.__version__,'device':'cpu','modules':len(MODULES),'completed_reports':len(list((S/'reports').glob('*.json'))),'active_jobs':active_jobs}
+    return {'status':'ok','python':sys.version.split()[0],'torch':torch_version,'device':'cpu','modules':len(MODULES),'completed_reports':len(list((S/'reports').glob('*.json'))),'active_jobs':active_jobs}
 
 @app.get('/api/assets/{module}')
 def assets(module:str):
@@ -167,6 +177,8 @@ def execute(job,module,params,first,second,data,key):
             r.data['metrics']['样例真实标签']=expected
         r.data['elapsed']=round(time.perf_counter()-start,3);r.data['module']=module;r.data['params']=params
         save_json(r.folder/'result.json',r.data);record.update(status='completed',elapsed=r.data['elapsed'],result=r.data)
+    except ModuleNotFoundError as e:
+        record.update(status='failed',error=f'缺少依赖 {e.name}。模型功能需要完整环境，请按 README 手动安装 support/requirements.txt 及 FaceNet 兼容依赖。');(S/'outputs'/job/'error.log').write_text(traceback.format_exc(),encoding='utf-8')
     except FileNotFoundError as e:
         record.update(status='failed',error='所需文件尚未就绪。');(S/'outputs'/job/'error.log').write_text(traceback.format_exc(),encoding='utf-8')
     except Exception as e:
